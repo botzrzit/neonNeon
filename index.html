@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Neon Orbit</title>
+<link rel="icon" href="images/icon.png">
+<link rel="preload" as="image" href="images/logo.png">
+<link rel="stylesheet" href="css/style.css">
+<script src="https://sdk.minepi.com/pi-sdk.js"></script>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="hud"><div id="lives"></div><div id="score"></div></div>
+<div id="combo"></div><div id="banner"></div>
+<div id="menu" class="scr">
+  <img src="images/logo.png" alt="" width="200" height="190" decoding="async">
+  <h1 data-i="title"></h1>
+  <p data-i="desc"></p>
+  <p id="user"></p>
+  <button id="play" data-i="play"></button>
+  <button class="s" id="bDaily"></button>
+  <div class="row"><button class="s" id="bMis" data-i="missions"></button><button class="s" id="bShop" data-i="shop"></button><button class="s" id="bBoard" data-i="board"></button></div>
+  <div class="row"><button class="s" id="bLogin" data-i="login"></button><button class="s" id="bLang"></button><button class="s" id="bSnd">🔊</button></div>
+</div>
+<div id="langs" class="scr hide"><h2>🌐</h2><div id="llist"></div><button class="s" data-back data-i="back"></button></div>
+<div id="missions" class="scr hide"><h2 data-i="missions"></h2><div id="mlist"></div><button class="s" data-back data-i="back"></button></div>
+<div id="shop" class="scr hide"><h2 data-i="shop"></h2><p id="coins"></p><div id="items"></div><button class="s" data-back data-i="back"></button></div>
+<div id="board" class="scr hide"><h2 data-i="board"></h2><ol id="rows"></ol><button class="s" data-back data-i="back"></button></div>
+<div id="over" class="scr hide"><h1 data-i="over"></h1><p id="res"></p><p id="bst"></p><button id="again" data-i="again"></button><button class="s" data-back data-i="menu"></button></div>
+<script src="js/i18n.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/pi.js"></script>
+<script src="js/game.js"></script>
+<script src="js/extras.js"></script>
+<script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{})</script>
+</body>
+</html>
