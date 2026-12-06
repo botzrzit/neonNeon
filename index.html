@@ -5,16 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Neon Orbit</title>
 <link rel="icon" href="images/icon.png">
-<link rel="preload" as="image" href="images/logo.png">
 <link rel="stylesheet" href="css/style.css">
 <script src="https://sdk.minepi.com/pi-sdk.js"></script>
 </head>
 <body>
 <canvas id="c"></canvas>
 <div id="hud"><div id="lives"></div><div id="score"></div></div>
+<div id="goal"><span id="gtxt"></span><b><i id="gbar"></i></b></div>
 <div id="combo"></div><div id="banner"></div>
+<button id="pbtn" class="s" aria-label="Pause" style="display:none">⏸</button>
 <div id="menu" class="scr">
-  <img src="images/logo.png" alt="" width="200" height="190" decoding="async">
+  <img src="images/logo.png" alt="Neon Orbit" width="190" height="168">
   <h1 data-i="title"></h1>
   <p data-i="desc"></p>
   <p id="user"></p>
@@ -22,17 +23,22 @@
   <button class="s" id="bDaily"></button>
   <div class="row"><button class="s" id="bMis" data-i="missions"></button><button class="s" id="bShop" data-i="shop"></button><button class="s" id="bBoard" data-i="board"></button></div>
   <div class="row"><button class="s" id="bLogin" data-i="login"></button><button class="s" id="bLang"></button><button class="s" id="bSnd">🔊</button></div>
+  <p class="legal"><a href="privacy.html">سياسة الخصوصية · Privacy</a> &nbsp;|&nbsp; <a href="terms.html">الشروط · Terms</a></p>
 </div>
-<div id="langs" class="scr hide"><h2>🌐</h2><div id="llist"></div><button class="s" data-back data-i="back"></button></div>
+<div id="levels" class="scr hide"><h2 data-i="levels"></h2><div id="wtabs" class="row"></div><div id="lgrid"></div><button class="s" data-back data-i="back"></button></div>
+<div id="langs" class="scr hide"><h2 data-i="langs"></h2><div id="lang"></div><button class="s" data-back data-i="back"></button></div>
+<div id="won" class="scr hide"><h1 data-i="win"></h1><p id="wres"></p><button id="wnext" data-i="next"></button><button class="s" id="wagain" data-i="again"></button><button class="s" data-back data-i="menu"></button></div>
 <div id="missions" class="scr hide"><h2 data-i="missions"></h2><div id="mlist"></div><button class="s" data-back data-i="back"></button></div>
 <div id="shop" class="scr hide"><h2 data-i="shop"></h2><p id="coins"></p><div id="items"></div><button class="s" data-back data-i="back"></button></div>
 <div id="board" class="scr hide"><h2 data-i="board"></h2><ol id="rows"></ol><button class="s" data-back data-i="back"></button></div>
+<div id="pause" class="scr hide"><h2 data-i="paused"></h2><button id="presume" data-i="resume"></button><button class="s" id="pquit" data-i="quit"></button></div>
 <div id="over" class="scr hide"><h1 data-i="over"></h1><p id="res"></p><p id="bst"></p><button id="again" data-i="again"></button><button class="s" data-back data-i="menu"></button></div>
 <script src="js/i18n.js"></script>
 <script src="js/audio.js"></script>
 <script src="js/pi.js"></script>
 <script src="js/game.js"></script>
 <script src="js/extras.js"></script>
+<script src="js/worlds.js"></script>
 <script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{})</script>
 </body>
 </html>
