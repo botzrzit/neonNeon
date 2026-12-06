@@ -1,5 +1,5 @@
 // عدّل هذا الرابط إلى رابط موقعك على Netlify (نفس موقع Super Cowboy)
-const API='https://YOUR-SITE.netlify.app/.netlify/functions';
+const API='https://neon-orbit-volcano.netlify.app/.netlify/functions';
 let piUser=null,piToken=null;
 const post=(fn,b)=>fetch(API+'/'+fn,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)}).then(r=>r.json());
 async function piLogin(){
@@ -19,5 +19,5 @@ function piBuy(item,amount,memo,done){
     onCancel:id=>pay('cancel',{paymentId:id}),onError:()=>{}});
 }
 function cloudSave(){if(!piToken)return;post('orbit-game',{action:'save',accessToken:piToken,best:D.best,coins:D.coins,own:D.own,skin:D.skin,up:D.up}).catch(()=>{})}
-async function cloudLoad(){try{const r=await post('orbit-game',{action:'load',accessToken:piToken});const p=r.player;if(p){D.best=Math.max(D.best,p.best||0);D.coins=Math.max(D.coins,p.coins||0);D.own=[...new Set([...D.own,...(p.own||[])])];D.skin=p.skin||D.skin;D.up={...D.up,...(p.up||{})};persist()}cloudSave()}catch(e){}}
+async function cloudLoad(){try{const r=await post('orbit-game',{action:'load',accessToken:piToken});const p=r.player;if(p){D.best=Math.max(D.best,p.best||0);D.coins=Math.max(D.coins,p.coins||0);D.own=[...new Set([...D.own,...(p.own||[])])];D.skin=p.skin||D.skin;D.up={...D.up,...(p.up||{}),lvl:Math.max(D.up.lvl||1,(p.up&&p.up.lvl)||1)};persist()}cloudSave()}catch(e){}}
 async function cloudBoard(){try{return (await post('orbit-game',{action:'leaderboard'})).rows}catch(e){return null}}
