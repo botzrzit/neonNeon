@@ -611,6 +611,6 @@ const L={
 }
 };
 const LANGN={"ar": "العربية", "en": "English", "fr": "Français", "es": "Español", "tr": "Türkçe", "id": "Indonesia", "ru": "Русский", "pt": "Português", "vi": "Tiếng Việt", "hi": "हिन्दी"};
-let lang=(()=>{try{const v=localStorage.getItem('no_lang');if(v&&L[v])return v;const n=(navigator.language||'ar').slice(0,2);return L[n]?n:'ar'}catch(e){return 'ar'}})();
+let lang=(()=>{try{const v=localStorage.getItem('no_lang');if(v&&L[v])return v;return 'en'}catch(e){return 'en'}})();
 const T=k=>(L[lang]&&L[lang][k])||L.en[k]||k;
 function applyLang(){document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';document.querySelectorAll('[data-i]').forEach(e=>e.textContent=T(e.dataset.i));document.getElementById('bLang').textContent='🌐 '+LANGN[lang];try{localStorage.setItem('no_lang',lang)}catch(e){}}
