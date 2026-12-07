@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ar">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -7,70 +7,38 @@
 <link rel="icon" href="images/icon.png">
 <style>
 :root{color-scheme:dark}
+*{box-sizing:border-box}
 body{margin:0;background:#0a0720;color:#e8e4ff;font:16px/1.8 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
-main{max-width:760px;margin:0 auto;padding:20px 18px 48px}
-h1{font-size:1.7rem;color:#2ef2d0;margin:.4em 0}h2{font-size:1.15rem;color:#ffb347;margin:1.6em 0 .3em}
-a{color:#8fd8ff}section{border-top:1px solid #2a2455;margin-top:28px;padding-top:8px}
-.nav{display:flex;gap:14px;flex-wrap:wrap;font-size:.95rem}small{opacity:.7}
-ul{padding-inline-start:1.3em}
+main{max-width:760px;margin:0 auto;padding:18px 18px 56px}
+h1{font-size:1.7rem;color:#2ef2d0;margin:.5em 0 .1em}h2{font-size:1.1rem;color:#ffb347;margin:1.5em 0 .3em}
+a{color:#8fd8ff}small{opacity:.7}ul{padding-inline-start:1.3em}li{margin:.25em 0}
+.top{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center}
+.langs{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 4px}
+.langs button{background:#1d1646;color:#e8e4ff;border:1px solid #3a3070;border-radius:999px;padding:6px 12px;font:inherit;font-size:.85rem;cursor:pointer}
+.langs button.on{background:#2ef2d0;color:#08121a;border-color:#2ef2d0;font-weight:700}
+section.l{border-top:1px solid #2a2455;margin-top:18px;padding-top:6px}
+.js section.l{display:none}.js section.l.on{display:block}
 </style>
 </head>
 <body>
 <main>
-<div class="nav"><a href="index.html">← Neon Orbit</a><a href="#en">English</a><a href="terms.html">الشروط / Terms</a></div>
-<section id="ar" dir="rtl" lang="ar">
-<h1>سياسة الخصوصية</h1>
-<small>آخر تحديث: 6 ديسمبر 2026</small>
-
-<p>تشرح هذه السياسة كيف تتعامل لعبة Neon Orbit ("اللعبة") مع بياناتك. باستخدامك اللعبة فأنت توافق على ما ورد هنا.</p>
-<h2>1. البيانات التي نجمعها</h2>
-<ul>
-<li><b>تقدّم اللعب على جهازك:</b> أفضل نتيجة، العملات، العناصر والأشكال المملوكة، الترقيات، المراحل المفتوحة، المهام اليومية، واللغة وإعدادات الصوت. تُحفظ في التخزين المحلي للمتصفح (localStorage).</li>
-<li><b>عند تسجيل الدخول عبر Pi Network:</b> اسم المستخدم في Pi ورمز الدخول (access token) لمرة التحقق من هويتك. لا نصل إلى كلمة مرور Pi أو مفاتيح محفظتك.</li>
-<li><b>الحفظ السحابي ولوحة الصدارة:</b> إن سجّلت الدخول بـ Pi، نخزّن اسم المستخدم وتقدّمك (أفضل نتيجة، عملات، مقتنيات، ترقيات) في قاعدة بيانات لاستعادتها على أجهزتك وعرض لوحة الصدارة.</li>
-<li><b>المدفوعات:</b> تتم عبر Pi Network. نستلم معرّف الدفعة ومعرّف المعاملة ونوع العنصر والمبلغ للتحقق من الدفعة وتسليم العنصر. لا نرى بيانات محفظتك الخاصة.</li>
-</ul>
-<h2>2. ما لا نفعله</h2>
-<ul><li>لا نعرض إعلانات ولا نبيع بياناتك ولا نشاركها لأغراض تسويقية.</li><li>لا نطلب اسمك الحقيقي أو بريدك أو موقعك الجغرافي.</li></ul>
-<h2>3. كيف نستخدم البيانات</h2>
-<p>لتشغيل اللعبة، حفظ تقدّمك ومزامنته، عرض لوحة الصدارة (اسم مستخدم Pi وأفضل نتيجة ظاهران للاعبين الآخرين)، التحقق من المدفوعات وتسليم المشتريات، ومنع إساءة الاستخدام.</p>
-<h2>4. المزوّدون الخارجيون</h2>
-<ul><li><b>Pi Network (Pi SDK وواجهة Pi API):</b> للمصادقة والمدفوعات، وتخضع لسياسة خصوصية Pi.</li><li><b>Netlify:</b> لاستضافة الدوال الخلفية.</li><li><b>Neon (PostgreSQL):</b> لتخزين الحفظ السحابي ولوحة الصدارة.</li></ul>
-<h2>5. التخزين المحلي وذاكرة التطبيق</h2>
-<p>تستخدم اللعبة التخزين المحلي وService Worker لتخزين ملفاتها مؤقتاً كي تعمل بسرعة وبدون اتصال. يمكنك مسحها من إعدادات المتصفح، وقد يؤدي ذلك لفقدان تقدّمك غير المحفوظ سحابياً.</p>
-<h2>6. الاحتفاظ بالبيانات وحذفها</h2>
-<p>نحتفظ بالبيانات السحابية ما دام حسابك نشطاً. لطلب حذف بياناتك السحابية أو الاستفسار عنها راسلنا على البريد أدناه مع اسم مستخدم Pi.</p>
-<h2>7. الأطفال</h2>
-<p>اللعبة غير موجّهة لمن هم دون 13 عاماً، ولا نجمع بياناتهم عمداً. المدفوعات عبر Pi تخضع لشروط Pi وأعمارها.</p>
-<h2>8. الأمان</h2>
-<p>نستخدم اتصالاً مشفّراً (HTTPS) ونتحقق من هوية اللاعب عبر Pi في الخادم، ولا يوجد نظام آمن بالكامل، لذا لا نضمن أماناً مطلقاً.</p>
-<h2>9. التغييرات</h2>
-<p>قد نحدّث هذه السياسة، وسيظهر تاريخ آخر تحديث أعلاها. استمرارك باللعب بعد التحديث يعني قبوله.</p>
-<h2>10. التواصل</h2>
-<p>للتواصل: <a href="mailto:YOUR-EMAIL@example.com">‏novaplayinc@gmail.com</a></p>
-</section>
-<section id="en" dir="ltr" lang="en">
-<h1>Privacy Policy</h1>
-<small>Last updated: December 6, 2026</small>
-
-<p>This policy explains how Neon Orbit (the "Game") handles your data. By using the Game you agree to it.</p>
+<div class="top"><a href="index.html">← Neon Orbit</a><a href="terms.html">Terms of Service</a></div>
+<div class="langs" id="langs"><button type="button" data-l="en" class="on">English</button><button type="button" data-l="ar">العربية</button><button type="button" data-l="fr">Français</button><button type="button" data-l="es">Español</button><button type="button" data-l="tr">Türkçe</button><button type="button" data-l="id">Indonesia</button><button type="button" data-l="ru">Русский</button><button type="button" data-l="pt">Português</button><button type="button" data-l="vi">Tiếng Việt</button><button type="button" data-l="hi">हिन्दी</button></div>
+<section class="l on" id="en" lang="en" dir="ltr">
+<h1>Privacy Policy</h1><small>Last updated: December 7, 2026</small>
+<p>This policy explains how Neon Orbit (the &quot;Game&quot;) handles your data. By using the Game you agree to it.</p>
 <h2>1. Data we collect</h2>
-<ul>
-<li><b>Progress on your device:</b> best score, coins, owned items/skins, upgrades, unlocked levels, daily missions, language and sound settings, stored in your browser's local storage.</li>
-<li><b>When you sign in with Pi Network:</b> your Pi username and an access token used to verify your identity. We never access your Pi password or wallet keys.</li>
-<li><b>Cloud save and leaderboard:</b> if you sign in with Pi, we store your username and progress (best score, coins, items, upgrades) in a database so it can be restored on your devices and shown on the leaderboard.</li>
-<li><b>Payments:</b> processed by Pi Network. We receive the payment ID, transaction ID, item type and amount to verify the payment and deliver the item. We do not see your private wallet data.</li>
-</ul>
+<ul><li><b>Progress on your device</b>: best score, coins, owned items and ships, upgrades, unlocked levels, daily missions, and language and sound settings, stored in your browser's local storage.</li><li><b>Pi sign-in</b>: your Pi username and an access token used to verify your identity. We never access your Pi password or wallet keys.</li><li><b>Cloud save and leaderboard</b>: if you sign in with Pi, we store your username and progress (best score, coins, items, upgrades) in a database so it can be restored on your devices and shown on the leaderboard.</li><li><b>Payments</b>: processed by Pi Network. We receive the payment ID, transaction ID, item type and amount to verify the payment and deliver the item. We do not see your private wallet data.</li></ul>
 <h2>2. What we do not do</h2>
 <ul><li>We show no ads, do not sell your data, and do not share it for marketing.</li><li>We do not ask for your real name, email or geolocation.</li></ul>
 <h2>3. How we use data</h2>
 <p>To run the Game, save and sync your progress, show the leaderboard (your Pi username and best score are visible to other players), verify payments and deliver purchases, and prevent abuse.</p>
 <h2>4. Third-party providers</h2>
-<ul><li><b>Pi Network (Pi SDK and Pi API):</b> authentication and payments, subject to Pi's own privacy policy.</li><li><b>Netlify:</b> hosts our backend functions.</li><li><b>Neon (PostgreSQL):</b> stores cloud saves and the leaderboard.</li></ul>
+<ul><li><b>Pi Network (Pi SDK and Pi API)</b>: authentication and payments, subject to Pi's own privacy policy.</li><li><b>Netlify</b>: hosts our backend functions.</li><li><b>Neon (PostgreSQL)</b>: stores cloud saves and the leaderboard.</li><li><b>Our web host</b>: serves the Game's files.</li></ul>
 <h2>5. Local storage and caching</h2>
 <p>The Game uses local storage and a service worker to cache its files so it loads fast and works offline. You can clear them in your browser settings, which may erase progress not saved to the cloud.</p>
 <h2>6. Retention and deletion</h2>
-<p>We keep cloud data while your account is active. To request deletion of your cloud data, email us below with your Pi username.</p>
+<p>We keep cloud data while your account is active. To request deletion of your cloud data, email us with your Pi username.</p>
 <h2>7. Children</h2>
 <p>The Game is not directed to children under 13 and we do not knowingly collect their data. Pi payments are subject to Pi's own terms and age requirements.</p>
 <h2>8. Security</h2>
@@ -78,8 +46,235 @@ ul{padding-inline-start:1.3em}
 <h2>9. Changes</h2>
 <p>We may update this policy; the date at the top will change. Continuing to play after an update means you accept it.</p>
 <h2>10. Contact</h2>
-<p>Contact: <a href="mailto:YOUR-EMAIL@example.com">‏novaplayinc@gmail.com</a></p>
+<p>Contact: <a href="mailto:YOUR-EMAIL@example.com">YOUR-EMAIL@example.com</a></p>
+</section>
+<section class="l" id="ar" lang="ar" dir="rtl">
+<h1>سياسة الخصوصية</h1><small>آخر تحديث: 7 ديسمبر 2026</small>
+<p>تشرح هذه السياسة كيف تتعامل لعبة Neon Orbit (&quot;اللعبة&quot;) مع بياناتك. باستخدامك اللعبة فأنت توافق على ما ورد هنا.</p>
+<h2>1. البيانات التي نجمعها</h2>
+<ul><li><b>تقدّمك على جهازك</b>: أفضل نتيجة، العملات، العناصر والسفن المملوكة، الترقيات، المراحل المفتوحة، المهام اليومية، وإعدادات اللغة والصوت، وتُحفظ في التخزين المحلي للمتصفح.</li><li><b>تسجيل الدخول عبر Pi</b>: اسم المستخدم في Pi ورمز دخول للتحقق من هويتك. لا نصل إلى كلمة مرور Pi أو مفاتيح محفظتك.</li><li><b>الحفظ السحابي ولوحة الصدارة</b>: إن سجّلت الدخول بـ Pi نخزّن اسم المستخدم وتقدّمك (أفضل نتيجة، عملات، عناصر، ترقيات) في قاعدة بيانات لاستعادته على أجهزتك وعرضه في لوحة الصدارة.</li><li><b>المدفوعات</b>: تتم عبر Pi Network. نستلم معرّف الدفعة ومعرّف المعاملة ونوع العنصر والمبلغ للتحقق من الدفعة وتسليم العنصر. لا نرى بيانات محفظتك الخاصة.</li></ul>
+<h2>2. ما لا نفعله</h2>
+<ul><li>لا نعرض إعلانات ولا نبيع بياناتك ولا نشاركها لأغراض تسويقية.</li><li>لا نطلب اسمك الحقيقي أو بريدك الإلكتروني أو موقعك الجغرافي.</li></ul>
+<h2>3. كيف نستخدم البيانات</h2>
+<p>لتشغيل اللعبة، وحفظ تقدّمك ومزامنته، وعرض لوحة الصدارة (اسم مستخدم Pi وأفضل نتيجة ظاهران للاعبين الآخرين)، والتحقق من المدفوعات وتسليم المشتريات، ومنع إساءة الاستخدام.</p>
+<h2>4. المزوّدون الخارجيون</h2>
+<ul><li><b>Pi Network (Pi SDK وPi API)</b>: للمصادقة والمدفوعات، وتخضع لسياسة خصوصية Pi.</li><li><b>Netlify</b>: لاستضافة الدوال الخلفية.</li><li><b>Neon (PostgreSQL)</b>: لتخزين الحفظ السحابي ولوحة الصدارة.</li><li><b>مزوّد الاستضافة</b>: لتقديم ملفات اللعبة.</li></ul>
+<h2>5. التخزين المحلي وذاكرة التطبيق</h2>
+<p>تستخدم اللعبة التخزين المحلي وService Worker لتخزين ملفاتها مؤقتاً كي تعمل بسرعة وبدون اتصال. يمكنك مسحها من إعدادات المتصفح، وقد يؤدي ذلك إلى فقدان التقدّم غير المحفوظ سحابياً.</p>
+<h2>6. الاحتفاظ بالبيانات وحذفها</h2>
+<p>نحتفظ بالبيانات السحابية ما دام حسابك نشطاً. لطلب حذف بياناتك السحابية راسلنا مع ذكر اسم مستخدم Pi.</p>
+<h2>7. الأطفال</h2>
+<p>اللعبة غير موجّهة لمن هم دون 13 عاماً، ولا نجمع بياناتهم عمداً. المدفوعات عبر Pi تخضع لشروط Pi ومتطلبات العمر فيها.</p>
+<h2>8. الأمان</h2>
+<p>نستخدم اتصالاً مشفّراً (HTTPS) ونتحقق من هوية اللاعب عبر Pi في الخادم. لا يوجد نظام آمن بالكامل، لذا لا نضمن أماناً مطلقاً.</p>
+<h2>9. التغييرات</h2>
+<p>قد نحدّث هذه السياسة وسيتغيّر التاريخ أعلاها. استمرارك في اللعب بعد التحديث يعني قبوله.</p>
+<h2>10. للتواصل</h2>
+<p>للتواصل: <a href="mailto:YOUR-EMAIL@example.com">YOUR-EMAIL@example.com</a></p>
+</section>
+<section class="l" id="fr" lang="fr" dir="ltr">
+<h1>Politique de confidentialité</h1><small>Dernière mise à jour : 7 décembre 2026</small>
+<p>Cette politique explique comment Neon Orbit (le « Jeu ») traite vos données. En utilisant le Jeu, vous l’acceptez.</p>
+<h2>1. Données collectées</h2>
+<ul><li><b>Progression sur votre appareil</b>: meilleur score, pièces, objets et vaisseaux possédés, améliorations, niveaux débloqués, missions quotidiennes, langue et réglages du son, stockés dans le stockage local de votre navigateur.</li><li><b>Connexion Pi</b>: votre nom d’utilisateur Pi et un jeton d’accès servant à vérifier votre identité. Nous n’accédons jamais à votre mot de passe Pi ni aux clés de votre portefeuille.</li><li><b>Sauvegarde cloud et classement</b>: si vous vous connectez avec Pi, nous enregistrons votre nom d’utilisateur et votre progression (meilleur score, pièces, objets, améliorations) dans une base de données afin de la restaurer sur vos appareils et de l’afficher au classement.</li><li><b>Paiements</b>: traités par Pi Network. Nous recevons l’identifiant du paiement, l’identifiant de transaction, le type d’objet et le montant afin de vérifier le paiement et livrer l’objet. Nous ne voyons pas les données privées de votre portefeuille.</li></ul>
+<h2>2. Ce que nous ne faisons pas</h2>
+<ul><li>Nous n’affichons aucune publicité, ne vendons pas vos données et ne les partageons pas à des fins marketing.</li><li>Nous ne demandons ni votre vrai nom, ni votre e-mail, ni votre géolocalisation.</li></ul>
+<h2>3. Utilisation des données</h2>
+<p>Pour faire fonctionner le Jeu, sauvegarder et synchroniser votre progression, afficher le classement (votre nom d’utilisateur Pi et votre meilleur score sont visibles des autres joueurs), vérifier les paiements, livrer les achats et prévenir les abus.</p>
+<h2>4. Prestataires tiers</h2>
+<ul><li><b>Pi Network (Pi SDK et API Pi)</b>: authentification et paiements, soumis à la politique de confidentialité de Pi.</li><li><b>Netlify</b>: héberge nos fonctions serveur.</li><li><b>Neon (PostgreSQL)</b>: stocke les sauvegardes cloud et le classement.</li><li><b>Notre hébergeur web</b>: diffuse les fichiers du Jeu.</li></ul>
+<h2>5. Stockage local et cache</h2>
+<p>Le Jeu utilise le stockage local et un service worker pour mettre ses fichiers en cache afin de se charger vite et de fonctionner hors ligne. Vous pouvez les effacer dans les réglages du navigateur, ce qui peut supprimer la progression non sauvegardée dans le cloud.</p>
+<h2>6. Conservation et suppression</h2>
+<p>Nous conservons les données cloud tant que votre compte est actif. Pour demander leur suppression, écrivez-nous en indiquant votre nom d’utilisateur Pi.</p>
+<h2>7. Enfants</h2>
+<p>Le Jeu ne s’adresse pas aux enfants de moins de 13 ans et nous ne collectons pas sciemment leurs données. Les paiements Pi sont soumis aux conditions et aux exigences d’âge de Pi.</p>
+<h2>8. Sécurité</h2>
+<p>Nous utilisons des connexions chiffrées (HTTPS) et vérifions le joueur via Pi côté serveur. Aucun système n’est totalement sûr ; nous ne pouvons donc pas garantir une sécurité absolue.</p>
+<h2>9. Modifications</h2>
+<p>Nous pouvons mettre à jour cette politique ; la date en haut sera modifiée. Continuer à jouer après une mise à jour vaut acceptation.</p>
+<h2>10. Contact</h2>
+<p>Contact: <a href="mailto:YOUR-EMAIL@example.com">YOUR-EMAIL@example.com</a></p>
+</section>
+<section class="l" id="es" lang="es" dir="ltr">
+<h1>Política de privacidad</h1><small>Última actualización: 7 de diciembre de 2026</small>
+<p>Esta política explica cómo Neon Orbit (el «Juego») trata tus datos. Al usar el Juego, la aceptas.</p>
+<h2>1. Datos que recopilamos</h2>
+<ul><li><b>Progreso en tu dispositivo</b>: mejor puntuación, monedas, objetos y naves que posees, mejoras, niveles desbloqueados, misiones diarias y ajustes de idioma y sonido, guardados en el almacenamiento local del navegador.</li><li><b>Inicio de sesión con Pi</b>: tu nombre de usuario de Pi y un token de acceso para verificar tu identidad. Nunca accedemos a tu contraseña de Pi ni a las claves de tu monedero.</li><li><b>Guardado en la nube y clasificación</b>: si inicias sesión con Pi, guardamos tu nombre de usuario y tu progreso (mejor puntuación, monedas, objetos, mejoras) en una base de datos para restaurarlo en tus dispositivos y mostrarlo en la clasificación.</li><li><b>Pagos</b>: los procesa Pi Network. Recibimos el ID del pago, el ID de la transacción, el tipo de objeto y el importe para verificar el pago y entregar el objeto. No vemos los datos privados de tu monedero.</li></ul>
+<h2>2. Lo que no hacemos</h2>
+<ul><li>No mostramos anuncios, no vendemos tus datos y no los compartimos con fines de marketing.</li><li>No pedimos tu nombre real, correo electrónico ni geolocalización.</li></ul>
+<h2>3. Cómo usamos los datos</h2>
+<p>Para ejecutar el Juego, guardar y sincronizar tu progreso, mostrar la clasificación (tu nombre de usuario de Pi y tu mejor puntuación son visibles para otros jugadores), verificar pagos, entregar compras y prevenir abusos.</p>
+<h2>4. Proveedores externos</h2>
+<ul><li><b>Pi Network (Pi SDK y API de Pi)</b>: autenticación y pagos, sujetos a la política de privacidad de Pi.</li><li><b>Netlify</b>: aloja nuestras funciones de servidor.</li><li><b>Neon (PostgreSQL)</b>: almacena los guardados en la nube y la clasificación.</li><li><b>Nuestro proveedor de alojamiento web</b>: sirve los archivos del Juego.</li></ul>
+<h2>5. Almacenamiento local y caché</h2>
+<p>El Juego usa almacenamiento local y un service worker para guardar sus archivos en caché y cargar rápido y funcionar sin conexión. Puedes borrarlos en los ajustes del navegador, lo que puede eliminar el progreso no guardado en la nube.</p>
+<h2>6. Conservación y eliminación</h2>
+<p>Conservamos los datos en la nube mientras tu cuenta esté activa. Para solicitar su eliminación, escríbenos indicando tu nombre de usuario de Pi.</p>
+<h2>7. Menores</h2>
+<p>El Juego no está dirigido a menores de 13 años y no recopilamos sus datos a sabiendas. Los pagos con Pi están sujetos a las condiciones y requisitos de edad de Pi.</p>
+<h2>8. Seguridad</h2>
+<p>Usamos conexiones cifradas (HTTPS) y verificamos al jugador mediante Pi en el servidor. Ningún sistema es totalmente seguro, por lo que no podemos garantizar una seguridad absoluta.</p>
+<h2>9. Cambios</h2>
+<p>Podemos actualizar esta política; la fecha de arriba cambiará. Seguir jugando después de una actualización significa que la aceptas.</p>
+<h2>10. Contacto</h2>
+<p>Contacto: <a href="mailto:YOUR-EMAIL@example.com">YOUR-EMAIL@example.com</a></p>
+</section>
+<section class="l" id="tr" lang="tr" dir="ltr">
+<h1>Gizlilik Politikası</h1><small>Son güncelleme: 7 Aralık 2026</small>
+<p>Bu politika, Neon Orbit’in (&quot;Oyun&quot;) verilerinizi nasıl işlediğini açıklar. Oyunu kullanarak bu politikayı kabul etmiş olursunuz.</p>
+<h2>1. Topladığımız veriler</h2>
+<ul><li><b>Cihazınızdaki ilerleme</b>: en yüksek skor, jetonlar, sahip olunan öğeler ve gemiler, geliştirmeler, açılan seviyeler, günlük görevler ile dil ve ses ayarları; tarayıcınızın yerel depolamasında tutulur.</li><li><b>Pi ile giriş</b>: Pi kullanıcı adınız ve kimliğinizi doğrulamak için kullanılan erişim belirteci. Pi şifrenize veya cüzdan anahtarlarınıza asla erişmeyiz.</li><li><b>Bulut kaydı ve skor tablosu</b>: Pi ile giriş yaparsanız kullanıcı adınızı ve ilerlemenizi (en yüksek skor, jetonlar, öğeler, geliştirmeler) cihazlarınızda geri yüklemek ve skor tablosunda göstermek için bir veritabanında saklarız.</li><li><b>Ödemeler</b>: Pi Network tarafından işlenir. Ödemeyi doğrulamak ve öğeyi teslim etmek için ödeme kimliğini, işlem kimliğini, öğe türünü ve tutarı alırız. Özel cüzdan verilerinizi görmeyiz.</li></ul>
+<h2>2. Yapmadıklarımız</h2>
+<ul><li>Reklam göstermeyiz, verilerinizi satmayız ve pazarlama amacıyla paylaşmayız.</li><li>Gerçek adınızı, e-postanızı veya konumunuzu istemeyiz.</li></ul>
+<h2>3. Verileri nasıl kullanırız</h2>
+<p>Oyunu çalıştırmak, ilerlemenizi kaydedip senkronize etmek, skor tablosunu göstermek (Pi kullanıcı adınız ve en yüksek skorunuz diğer oyunculara görünür), ödemeleri doğrulayıp satın alımları teslim etmek ve kötüye kullanımı önlemek için.</p>
+<h2>4. Üçüncü taraf sağlayıcılar</h2>
+<ul><li><b>Pi Network (Pi SDK ve Pi API)</b>: kimlik doğrulama ve ödemeler; Pi’nin kendi gizlilik politikasına tabidir.</li><li><b>Netlify</b>: arka uç fonksiyonlarımızı barındırır.</li><li><b>Neon (PostgreSQL)</b>: bulut kayıtlarını ve skor tablosunu saklar.</li><li><b>Web barındırma sağlayıcımız</b>: Oyun dosyalarını sunar.</li></ul>
+<h2>5. Yerel depolama ve önbellek</h2>
+<p>Oyun, dosyalarını önbelleğe alıp hızlı yüklenmek ve çevrimdışı çalışmak için yerel depolama ve service worker kullanır. Bunları tarayıcı ayarlarından silebilirsiniz; bu, buluta kaydedilmemiş ilerlemeyi silebilir.</p>
+<h2>6. Saklama ve silme</h2>
+<p>Hesabınız etkin olduğu sürece bulut verilerini saklarız. Silinmesini istemek için Pi kullanıcı adınızla bize e-posta gönderin.</p>
+<h2>7. Çocuklar</h2>
+<p>Oyun 13 yaşın altındaki çocuklara yönelik değildir ve bilerek verilerini toplamayız. Pi ödemeleri Pi’nin kendi şartlarına ve yaş gereksinimlerine tabidir.</p>
+<h2>8. Güvenlik</h2>
+<p>Şifreli bağlantılar (HTTPS) kullanır ve oyuncuyu sunucuda Pi üzerinden doğrularız. Hiçbir sistem tamamen güvenli değildir; bu nedenle mutlak güvenliği garanti edemeyiz.</p>
+<h2>9. Değişiklikler</h2>
+<p>Bu politikayı güncelleyebiliriz; üstteki tarih değişir. Güncellemeden sonra oynamaya devam etmeniz kabul ettiğiniz anlamına gelir.</p>
+<h2>10. İletişim</h2>
+<p>İletişim: <a href="mailto:YOUR-EMAIL@example.com">YOUR-EMAIL@example.com</a></p>
+</section>
+<section class="l" id="id" lang="id" dir="ltr">
+<h1>Kebijakan Privasi</h1><small>Terakhir diperbarui: 7 Desember 2026</small>
+<p>Kebijakan ini menjelaskan bagaimana Neon Orbit (&quot;Game&quot;) menangani data Anda. Dengan memainkan Game, Anda menyetujuinya.</p>
+<h2>1. Data yang kami kumpulkan</h2>
+<ul><li><b>Progres di perangkat Anda</b>: skor terbaik, koin, item dan pesawat yang dimiliki, peningkatan, level yang terbuka, misi harian, serta pengaturan bahasa dan suara, disimpan di penyimpanan lokal browser Anda.</li><li><b>Masuk dengan Pi</b>: nama pengguna Pi Anda dan token akses untuk memverifikasi identitas. Kami tidak pernah mengakses kata sandi Pi atau kunci dompet Anda.</li><li><b>Simpanan cloud dan papan peringkat</b>: jika Anda masuk dengan Pi, kami menyimpan nama pengguna dan progres Anda (skor terbaik, koin, item, peningkatan) di basis data agar dapat dipulihkan di perangkat Anda dan ditampilkan di papan peringkat.</li><li><b>Pembayaran</b>: diproses oleh Pi Network. Kami menerima ID pembayaran, ID transaksi, jenis item, dan jumlah untuk memverifikasi pembayaran dan mengirim item. Kami tidak melihat data dompet pribadi Anda.</li></ul>
+<h2>2. Yang tidak kami lakukan</h2>
+<ul><li>Kami tidak menampilkan iklan, tidak menjual data Anda, dan tidak membagikannya untuk pemasaran.</li><li>Kami tidak meminta nama asli, email, atau geolokasi Anda.</li></ul>
+<h2>3. Cara kami menggunakan data</h2>
+<p>Untuk menjalankan Game, menyimpan dan menyinkronkan progres, menampilkan papan peringkat (nama pengguna Pi dan skor terbaik Anda terlihat oleh pemain lain), memverifikasi pembayaran dan mengirim pembelian, serta mencegah penyalahgunaan.</p>
+<h2>4. Penyedia pihak ketiga</h2>
+<ul><li><b>Pi Network (Pi SDK dan Pi API)</b>: autentikasi dan pembayaran, tunduk pada kebijakan privasi Pi sendiri.</li><li><b>Netlify</b>: menghosting fungsi backend kami.</li><li><b>Neon (PostgreSQL)</b>: menyimpan simpanan cloud dan papan peringkat.</li><li><b>Penyedia hosting web kami</b>: menyajikan file Game.</li></ul>
+<h2>5. Penyimpanan lokal dan cache</h2>
+<p>Game menggunakan penyimpanan lokal dan service worker untuk menyimpan file di cache agar cepat dimuat dan dapat berjalan offline. Anda dapat menghapusnya di pengaturan browser, yang dapat menghapus progres yang belum tersimpan di cloud.</p>
+<h2>6. Penyimpanan dan penghapusan</h2>
+<p>Kami menyimpan data cloud selama akun Anda aktif. Untuk meminta penghapusan, kirim email kepada kami dengan nama pengguna Pi Anda.</p>
+<h2>7. Anak-anak</h2>
+<p>Game ini tidak ditujukan untuk anak di bawah 13 tahun dan kami tidak dengan sengaja mengumpulkan data mereka. Pembayaran Pi tunduk pada ketentuan dan persyaratan usia Pi.</p>
+<h2>8. Keamanan</h2>
+<p>Kami menggunakan koneksi terenkripsi (HTTPS) dan memverifikasi pemain melalui Pi di server. Tidak ada sistem yang sepenuhnya aman, sehingga kami tidak dapat menjamin keamanan mutlak.</p>
+<h2>9. Perubahan</h2>
+<p>Kami dapat memperbarui kebijakan ini; tanggal di bagian atas akan berubah. Melanjutkan bermain setelah pembaruan berarti Anda menerimanya.</p>
+<h2>10. Kontak</h2>
+<p>Kontak: <a href="mailto:YOUR-EMAIL@example.com">YOUR-EMAIL@example.com</a></p>
+</section>
+<section class="l" id="ru" lang="ru" dir="ltr">
+<h1>Политика конфиденциальности</h1><small>Последнее обновление: 7 декабря 2026 г.</small>
+<p>Эта политика объясняет, как Neon Orbit («Игра») обрабатывает ваши данные. Используя Игру, вы с ней соглашаетесь.</p>
+<h2>1. Какие данные мы собираем</h2>
+<ul><li><b>Прогресс на вашем устройстве</b>: лучший результат, монеты, имеющиеся предметы и корабли, улучшения, открытые уровни, ежедневные задания, настройки языка и звука; хранятся в локальном хранилище браузера.</li><li><b>Вход через Pi</b>: ваше имя пользователя Pi и токен доступа для проверки личности. Мы никогда не получаем доступ к вашему паролю Pi или ключам кошелька.</li><li><b>Облачное сохранение и таблица лидеров</b>: если вы входите через Pi, мы храним ваше имя пользователя и прогресс (лучший результат, монеты, предметы, улучшения) в базе данных, чтобы восстановить его на ваших устройствах и показать в таблице лидеров.</li><li><b>Платежи</b>: обрабатываются Pi Network. Мы получаем идентификатор платежа, идентификатор транзакции, тип предмета и сумму, чтобы проверить платёж и выдать предмет. Мы не видим личные данные вашего кошелька.</li></ul>
+<h2>2. Чего мы не делаем</h2>
+<ul><li>Мы не показываем рекламу, не продаём ваши данные и не передаём их в маркетинговых целях.</li><li>Мы не запрашиваем ваше настоящее имя, эл. почту или геолокацию.</li></ul>
+<h2>3. Как мы используем данные</h2>
+<p>Чтобы запускать Игру, сохранять и синхронизировать прогресс, показывать таблицу лидеров (ваше имя пользователя Pi и лучший результат видны другим игрокам), проверять платежи, выдавать покупки и предотвращать злоупотребления.</p>
+<h2>4. Сторонние поставщики</h2>
+<ul><li><b>Pi Network (Pi SDK и Pi API)</b>: аутентификация и платежи; действует собственная политика конфиденциальности Pi.</li><li><b>Netlify</b>: размещает наши серверные функции.</li><li><b>Neon (PostgreSQL)</b>: хранит облачные сохранения и таблицу лидеров.</li><li><b>Наш веб-хостинг</b>: передаёт файлы Игры.</li></ul>
+<h2>5. Локальное хранилище и кэш</h2>
+<p>Игра использует локальное хранилище и service worker, чтобы кэшировать файлы, быстро загружаться и работать офлайн. Вы можете удалить их в настройках браузера, что может стереть прогресс, не сохранённый в облаке.</p>
+<h2>6. Хранение и удаление</h2>
+<p>Мы храним облачные данные, пока ваша учётная запись активна. Чтобы запросить удаление, напишите нам, указав имя пользователя Pi.</p>
+<h2>7. Дети</h2>
+<p>Игра не предназначена для детей младше 13 лет, и мы сознательно не собираем их данные. Платежи Pi регулируются условиями и возрастными требованиями Pi.</p>
+<h2>8. Безопасность</h2>
+<p>Мы используем шифрованные соединения (HTTPS) и проверяем игрока через Pi на сервере. Ни одна система не защищена полностью, поэтому мы не можем гарантировать абсолютную безопасность.</p>
+<h2>9. Изменения</h2>
+<p>Мы можем обновлять эту политику; дата вверху изменится. Продолжая играть после обновления, вы принимаете её.</p>
+<h2>10. Контакты</h2>
+<p>Контакты: <a href="mailto:YOUR-EMAIL@example.com">YOUR-EMAIL@example.com</a></p>
+</section>
+<section class="l" id="pt" lang="pt" dir="ltr">
+<h1>Política de Privacidade</h1><small>Última atualização: 7 de dezembro de 2026</small>
+<p>Esta política explica como o Neon Orbit (o «Jogo») trata seus dados. Ao usar o Jogo, você a aceita.</p>
+<h2>1. Dados que coletamos</h2>
+<ul><li><b>Progresso no seu dispositivo</b>: melhor pontuação, moedas, itens e naves que você possui, melhorias, níveis desbloqueados, missões diárias e configurações de idioma e som, guardados no armazenamento local do navegador.</li><li><b>Login com Pi</b>: seu nome de usuário Pi e um token de acesso para verificar sua identidade. Nunca acessamos sua senha Pi nem as chaves da sua carteira.</li><li><b>Salvamento na nuvem e ranking</b>: se você entrar com Pi, guardamos seu nome de usuário e seu progresso (melhor pontuação, moedas, itens, melhorias) em um banco de dados para restaurá-lo nos seus dispositivos e exibi-lo no ranking.</li><li><b>Pagamentos</b>: processados pela Pi Network. Recebemos o ID do pagamento, o ID da transação, o tipo de item e o valor para verificar o pagamento e entregar o item. Não vemos os dados privados da sua carteira.</li></ul>
+<h2>2. O que não fazemos</h2>
+<ul><li>Não exibimos anúncios, não vendemos seus dados e não os compartilhamos para marketing.</li><li>Não pedimos seu nome real, e-mail ou geolocalização.</li></ul>
+<h2>3. Como usamos os dados</h2>
+<p>Para executar o Jogo, salvar e sincronizar seu progresso, exibir o ranking (seu nome de usuário Pi e sua melhor pontuação ficam visíveis para outros jogadores), verificar pagamentos, entregar compras e prevenir abusos.</p>
+<h2>4. Provedores terceiros</h2>
+<ul><li><b>Pi Network (Pi SDK e API Pi)</b>: autenticação e pagamentos, sujeitos à política de privacidade da própria Pi.</li><li><b>Netlify</b>: hospeda nossas funções de servidor.</li><li><b>Neon (PostgreSQL)</b>: armazena os salvamentos na nuvem e o ranking.</li><li><b>Nossa hospedagem web</b>: entrega os arquivos do Jogo.</li></ul>
+<h2>5. Armazenamento local e cache</h2>
+<p>O Jogo usa armazenamento local e um service worker para guardar seus arquivos em cache, carregar rápido e funcionar offline. Você pode apagá-los nas configurações do navegador, o que pode eliminar o progresso não salvo na nuvem.</p>
+<h2>6. Retenção e exclusão</h2>
+<p>Mantemos os dados na nuvem enquanto sua conta estiver ativa. Para solicitar a exclusão, envie um e-mail com seu nome de usuário Pi.</p>
+<h2>7. Crianças</h2>
+<p>O Jogo não é direcionado a menores de 13 anos e não coletamos seus dados intencionalmente. Pagamentos Pi estão sujeitos aos termos e requisitos de idade da Pi.</p>
+<h2>8. Segurança</h2>
+<p>Usamos conexões criptografadas (HTTPS) e verificamos o jogador via Pi no servidor. Nenhum sistema é totalmente seguro, por isso não podemos garantir segurança absoluta.</p>
+<h2>9. Alterações</h2>
+<p>Podemos atualizar esta política; a data no topo será alterada. Continuar jogando após uma atualização significa que você a aceita.</p>
+<h2>10. Contato</h2>
+<p>Contato: <a href="mailto:YOUR-EMAIL@example.com">YOUR-EMAIL@example.com</a></p>
+</section>
+<section class="l" id="vi" lang="vi" dir="ltr">
+<h1>Chính sách quyền riêng tư</h1><small>Cập nhật lần cuối: 7 tháng 12, 2026</small>
+<p>Chính sách này giải thích cách Neon Orbit (&quot;Trò chơi&quot;) xử lý dữ liệu của bạn. Khi sử dụng Trò chơi, bạn đồng ý với chính sách này.</p>
+<h2>1. Dữ liệu chúng tôi thu thập</h2>
+<ul><li><b>Tiến trình trên thiết bị của bạn</b>: điểm cao nhất, xu, vật phẩm và phi cơ đang sở hữu, nâng cấp, màn chơi đã mở, nhiệm vụ hằng ngày, cài đặt ngôn ngữ và âm thanh, được lưu trong bộ nhớ cục bộ của trình duyệt.</li><li><b>Đăng nhập bằng Pi</b>: tên người dùng Pi và mã truy cập dùng để xác minh danh tính. Chúng tôi không bao giờ truy cập mật khẩu Pi hay khóa ví của bạn.</li><li><b>Lưu đám mây và bảng xếp hạng</b>: nếu bạn đăng nhập bằng Pi, chúng tôi lưu tên người dùng và tiến trình (điểm cao nhất, xu, vật phẩm, nâng cấp) vào cơ sở dữ liệu để khôi phục trên các thiết bị của bạn và hiển thị trên bảng xếp hạng.</li><li><b>Thanh toán</b>: do Pi Network xử lý. Chúng tôi nhận mã thanh toán, mã giao dịch, loại vật phẩm và số tiền để xác minh thanh toán và giao vật phẩm. Chúng tôi không thấy dữ liệu ví riêng tư của bạn.</li></ul>
+<h2>2. Những điều chúng tôi không làm</h2>
+<ul><li>Chúng tôi không hiển thị quảng cáo, không bán dữ liệu của bạn và không chia sẻ cho mục đích tiếp thị.</li><li>Chúng tôi không yêu cầu tên thật, email hay vị trí địa lý của bạn.</li></ul>
+<h2>3. Cách chúng tôi sử dụng dữ liệu</h2>
+<p>Để vận hành Trò chơi, lưu và đồng bộ tiến trình, hiển thị bảng xếp hạng (tên người dùng Pi và điểm cao nhất của bạn hiển thị với người chơi khác), xác minh thanh toán và giao hàng, đồng thời ngăn chặn lạm dụng.</p>
+<h2>4. Nhà cung cấp bên thứ ba</h2>
+<ul><li><b>Pi Network (Pi SDK và Pi API)</b>: xác thực và thanh toán, theo chính sách quyền riêng tư của Pi.</li><li><b>Netlify</b>: lưu trữ các hàm phía máy chủ của chúng tôi.</li><li><b>Neon (PostgreSQL)</b>: lưu dữ liệu đám mây và bảng xếp hạng.</li><li><b>Nhà cung cấp lưu trữ web</b>: phân phối các tệp của Trò chơi.</li></ul>
+<h2>5. Bộ nhớ cục bộ và bộ nhớ đệm</h2>
+<p>Trò chơi dùng bộ nhớ cục bộ và service worker để lưu đệm tệp, giúp tải nhanh và chạy ngoại tuyến. Bạn có thể xóa chúng trong cài đặt trình duyệt, việc này có thể xóa tiến trình chưa lưu lên đám mây.</p>
+<h2>6. Lưu giữ và xóa dữ liệu</h2>
+<p>Chúng tôi lưu dữ liệu đám mây khi tài khoản của bạn còn hoạt động. Để yêu cầu xóa, hãy gửi email cho chúng tôi kèm tên người dùng Pi.</p>
+<h2>7. Trẻ em</h2>
+<p>Trò chơi không dành cho trẻ dưới 13 tuổi và chúng tôi không cố ý thu thập dữ liệu của trẻ. Thanh toán Pi tuân theo điều khoản và yêu cầu độ tuổi của Pi.</p>
+<h2>8. Bảo mật</h2>
+<p>Chúng tôi dùng kết nối mã hóa (HTTPS) và xác minh người chơi qua Pi trên máy chủ. Không hệ thống nào an toàn tuyệt đối nên chúng tôi không thể đảm bảo bảo mật tuyệt đối.</p>
+<h2>9. Thay đổi</h2>
+<p>Chúng tôi có thể cập nhật chính sách này; ngày ở đầu trang sẽ thay đổi. Tiếp tục chơi sau khi cập nhật nghĩa là bạn chấp nhận.</p>
+<h2>10. Liên hệ</h2>
+<p>Liên hệ: <a href="mailto:YOUR-EMAIL@example.com">YOUR-EMAIL@example.com</a></p>
+</section>
+<section class="l" id="hi" lang="hi" dir="ltr">
+<h1>गोपनीयता नीति</h1><small>अंतिम अपडेट: 7 दिसंबर 2026</small>
+<p>यह नीति बताती है कि Neon Orbit (&quot;गेम&quot;) आपके डेटा को कैसे संभालता है। गेम का उपयोग करके आप इससे सहमत होते हैं।</p>
+<h2>1. हम कौन-सा डेटा इकट्ठा करते हैं</h2>
+<ul><li><b>आपके डिवाइस पर प्रगति</b>: सर्वोच्च स्कोर, सिक्के, स्वामित्व वाली वस्तुएँ और जहाज़, अपग्रेड, अनलॉक स्तर, दैनिक मिशन तथा भाषा और ध्वनि सेटिंग्स, जो आपके ब्राउज़र के लोकल स्टोरेज में रखी जाती हैं।</li><li><b>Pi से साइन-इन</b>: आपका Pi यूज़रनेम और पहचान सत्यापित करने के लिए एक एक्सेस टोकन। हम आपके Pi पासवर्ड या वॉलेट कुंजियों तक कभी नहीं पहुँचते।</li><li><b>क्लाउड सेव और लीडरबोर्ड</b>: यदि आप Pi से साइन-इन करते हैं, तो हम आपका यूज़रनेम और प्रगति (सर्वोच्च स्कोर, सिक्के, वस्तुएँ, अपग्रेड) डेटाबेस में सहेजते हैं ताकि उसे आपके डिवाइसों पर बहाल किया जा सके और लीडरबोर्ड पर दिखाया जा सके।</li><li><b>भुगतान</b>: Pi Network द्वारा संसाधित। भुगतान सत्यापित करने और वस्तु देने के लिए हमें भुगतान आईडी, लेन-देन आईडी, वस्तु का प्रकार और राशि मिलती है। हम आपके निजी वॉलेट का डेटा नहीं देखते।</li></ul>
+<h2>2. हम क्या नहीं करते</h2>
+<ul><li>हम विज्ञापन नहीं दिखाते, आपका डेटा नहीं बेचते और मार्केटिंग के लिए साझा नहीं करते।</li><li>हम आपका असली नाम, ईमेल या लोकेशन नहीं माँगते।</li></ul>
+<h2>3. हम डेटा का उपयोग कैसे करते हैं</h2>
+<p>गेम चलाने, आपकी प्रगति सहेजने और सिंक करने, लीडरबोर्ड दिखाने (आपका Pi यूज़रनेम और सर्वोच्च स्कोर अन्य खिलाड़ियों को दिखाई देते हैं), भुगतान सत्यापित करने और खरीदारी पहुँचाने तथा दुरुपयोग रोकने के लिए।</p>
+<h2>4. तृतीय-पक्ष प्रदाता</h2>
+<ul><li><b>Pi Network (Pi SDK और Pi API)</b>: प्रमाणीकरण और भुगतान, जो Pi की अपनी गोपनीयता नीति के अधीन हैं।</li><li><b>Netlify</b>: हमारे बैकएंड फ़ंक्शन होस्ट करता है।</li><li><b>Neon (PostgreSQL)</b>: क्लाउड सेव और लीडरबोर्ड संग्रहीत करता है।</li><li><b>हमारा वेब होस्ट</b>: गेम की फ़ाइलें उपलब्ध कराता है।</li></ul>
+<h2>5. लोकल स्टोरेज और कैश</h2>
+<p>गेम अपनी फ़ाइलें कैश करने, तेज़ी से लोड होने और ऑफ़लाइन चलने के लिए लोकल स्टोरेज और सर्विस वर्कर का उपयोग करता है। आप इन्हें ब्राउज़र सेटिंग्स में साफ़ कर सकते हैं, जिससे क्लाउड में सहेजी न गई प्रगति मिट सकती है।</p>
+<h2>6. डेटा रखना और हटाना</h2>
+<p>जब तक आपका खाता सक्रिय है, हम क्लाउड डेटा रखते हैं। हटाने का अनुरोध करने के लिए अपने Pi यूज़रनेम के साथ हमें ईमेल करें।</p>
+<h2>7. बच्चे</h2>
+<p>गेम 13 वर्ष से कम उम्र के बच्चों के लिए नहीं है और हम जानबूझकर उनका डेटा इकट्ठा नहीं करते। Pi भुगतान Pi की अपनी शर्तों और आयु-आवश्यकताओं के अधीन हैं।</p>
+<h2>8. सुरक्षा</h2>
+<p>हम एन्क्रिप्टेड कनेक्शन (HTTPS) का उपयोग करते हैं और सर्वर पर Pi के माध्यम से खिलाड़ी को सत्यापित करते हैं। कोई भी सिस्टम पूरी तरह सुरक्षित नहीं होता, इसलिए हम पूर्ण सुरक्षा की गारंटी नहीं दे सकते।</p>
+<h2>9. बदलाव</h2>
+<p>हम इस नीति को अपडेट कर सकते हैं; ऊपर की तारीख बदल जाएगी। अपडेट के बाद खेलना जारी रखने का अर्थ है कि आप इसे स्वीकार करते हैं।</p>
+<h2>10. संपर्क</h2>
+<p>संपर्क: <a href="mailto:YOUR-EMAIL@example.com">YOUR-EMAIL@example.com</a></p>
 </section>
 </main>
+<script>
+(function(){
+var d=document,root=d.documentElement,secs=[].slice.call(d.querySelectorAll('section.l')),btns=[].slice.call(d.querySelectorAll('#langs button'));
+root.className='js';
+function show(l){secs.forEach(function(s){s.classList.toggle('on',s.id===l)});btns.forEach(function(b){b.classList.toggle('on',b.dataset.l===l)});}
+btns.forEach(function(b){b.onclick=function(){show(b.dataset.l);try{history.replaceState(null,'','#'+b.dataset.l)}catch(e){}}});
+var h=(location.hash||'').slice(1),saved=null;try{saved=localStorage.getItem('no_lang')}catch(e){}
+var ids=secs.map(function(s){return s.id});
+show(ids.indexOf(h)>-1?h:(ids.indexOf(saved)>-1?saved:'en'));
+})();
+</script>
 </body>
 </html>

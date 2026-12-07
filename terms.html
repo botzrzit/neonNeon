@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ar">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -7,68 +7,36 @@
 <link rel="icon" href="images/icon.png">
 <style>
 :root{color-scheme:dark}
+*{box-sizing:border-box}
 body{margin:0;background:#0a0720;color:#e8e4ff;font:16px/1.8 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
-main{max-width:760px;margin:0 auto;padding:20px 18px 48px}
-h1{font-size:1.7rem;color:#2ef2d0;margin:.4em 0}h2{font-size:1.15rem;color:#ffb347;margin:1.6em 0 .3em}
-a{color:#8fd8ff}section{border-top:1px solid #2a2455;margin-top:28px;padding-top:8px}
-.nav{display:flex;gap:14px;flex-wrap:wrap;font-size:.95rem}small{opacity:.7}
-ul{padding-inline-start:1.3em}
+main{max-width:760px;margin:0 auto;padding:18px 18px 56px}
+h1{font-size:1.7rem;color:#2ef2d0;margin:.5em 0 .1em}h2{font-size:1.1rem;color:#ffb347;margin:1.5em 0 .3em}
+a{color:#8fd8ff}small{opacity:.7}ul{padding-inline-start:1.3em}li{margin:.25em 0}
+.top{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center}
+.langs{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 4px}
+.langs button{background:#1d1646;color:#e8e4ff;border:1px solid #3a3070;border-radius:999px;padding:6px 12px;font:inherit;font-size:.85rem;cursor:pointer}
+.langs button.on{background:#2ef2d0;color:#08121a;border-color:#2ef2d0;font-weight:700}
+section.l{border-top:1px solid #2a2455;margin-top:18px;padding-top:6px}
+.js section.l{display:none}.js section.l.on{display:block}
 </style>
 </head>
 <body>
 <main>
-<div class="nav"><a href="index.html">← Neon Orbit</a><a href="#en">English</a><a href="privacy.html">الخصوصية / Privacy</a></div>
-<section id="ar" dir="rtl" lang="ar">
-<h1>الشروط والأحكام</h1>
-<small>آخر تحديث: 6 ديسمبر 2026</small>
-
-<p>باستخدامك لعبة Neon Orbit ("اللعبة") فأنت توافق على هذه الشروط. إن لم توافق فلا تستخدم اللعبة.</p>
-<h2>1. الاستخدام</h2>
-<p>اللعبة للترفيه الشخصي. يُمنع الغش، أو استغلال الثغرات، أو التلاعب بالنتائج ولوحة الصدارة، أو محاولة الوصول غير المصرّح به إلى الخوادم، أو إعادة هندسة الدوال الخلفية. يحق لنا إعادة ضبط أو حذف تقدّم من يخالف ذلك.</p>
-<h2>2. الحساب وPi Network</h2>
-<p>تسجيل الدخول اختياري عبر Pi Network، وأنت مسؤول عن حسابك في Pi وأمانه. استخدامك لخدمات Pi يخضع لشروط Pi وسياساتها.</p>
-<h2>3. المشتريات والمدفوعات</h2>
-<ul>
-<li>العناصر المدفوعة (مثل الشكل القوس قزحي، حزمة العملات، حياة إضافية) تُشترى بعملة Pi داخل اللعبة وتُسلَّم رقمياً.</li>
-<li>الأسعار معروضة قبل الدفع، وتُعالَج الدفعة عبر Pi، ولا نتحكم في رسوم الشبكة أو توقيتها.</li>
-<li>العناصر الرقمية افتراضية ولا قيمة نقدية لها خارج اللعبة، ولا يمكن تحويلها أو بيعها.</li>
-<li>لأنها تُسلَّم فوراً فالمدفوعات المكتملة غير قابلة للاسترداد عموماً، إلا إن كان القانون المحلي يوجب غير ذلك أو فشل التسليم بسبب خطأ منا، وفي هذه الحالة راسلنا ومعك معرّف الدفعة.</li>
-</ul>
-<h2>4. العملات والمقتنيات داخل اللعبة</h2>
-<p>العملات (🪙) والأشكال والترقيات عناصر افتراضية بلا قيمة مالية. قد نعدّل الأسعار أو التوازن أو نصفّر الحسابات عند اللزوم لحماية اللعبة.</p>
-<h2>5. الملكية الفكرية</h2>
-<p>الرسومات والشخصيات والشيفرة والأصوات والاسم والشعار ملك لمطوّر اللعبة ومحمية، ولا يجوز نسخها أو إعادة توزيعها أو استغلالها تجارياً دون إذن مكتوب.</p>
-<h2>6. إخلاء المسؤولية</h2>
-<p>تُقدَّم اللعبة "كما هي" دون ضمانات من أي نوع، ولا نضمن عملها دون انقطاع أو أخطاء أو احتفاظها بتقدّمك. قد تتأثر الخدمة بانقطاع Pi أو الاستضافة أو الإنترنت.</p>
-<h2>7. حدود المسؤولية</h2>
-<p>إلى أقصى حد يسمح به القانون، لا نتحمل مسؤولية أي أضرار غير مباشرة أو عرضية أو خسارة بيانات أو أرباح ناتجة عن استخدام اللعبة.</p>
-<h2>8. التعليق والإنهاء</h2>
-<p>يحق لنا تعليق الوصول أو إيقاف اللعبة أو أجزاء منها في أي وقت، ويمكنك التوقف عن اللعب متى شئت.</p>
-<h2>9. التعديلات</h2>
-<p>قد نحدّث هذه الشروط، واستمرارك في استخدام اللعبة بعد التحديث يعني قبولك لها.</p>
-<h2>10. الخصوصية والتواصل</h2>
-<p>تخضع بياناتك لـ <a href="privacy.html">سياسة الخصوصية</a>. للتواصل: <a href="mailto:YOUR-EMAIL@example.com">‏‪novaplayinc@gmail.com</a></p>
-</section>
-<section id="en" dir="ltr" lang="en">
-<h1>Terms of Service</h1>
-<small>Last updated: December 6, 2026</small>
-
-<p>By using Neon Orbit (the "Game") you agree to these Terms. If you do not agree, do not use the Game.</p>
+<div class="top"><a href="index.html">← Neon Orbit</a><a href="privacy.html">Privacy Policy</a></div>
+<div class="langs" id="langs"><button type="button" data-l="en" class="on">English</button><button type="button" data-l="ar">العربية</button><button type="button" data-l="fr">Français</button><button type="button" data-l="es">Español</button><button type="button" data-l="tr">Türkçe</button><button type="button" data-l="id">Indonesia</button><button type="button" data-l="ru">Русский</button><button type="button" data-l="pt">Português</button><button type="button" data-l="vi">Tiếng Việt</button><button type="button" data-l="hi">हिन्दी</button></div>
+<section class="l on" id="en" lang="en" dir="ltr">
+<h1>Terms of Service</h1><small>Last updated: December 7, 2026</small>
+<p>By using Neon Orbit (the &quot;Game&quot;) you agree to these Terms. If you do not agree, do not use the Game.</p>
 <h2>1. Use of the Game</h2>
-<p>The Game is for personal entertainment. Cheating, exploiting bugs, manipulating scores or the leaderboard, attempting unauthorized access to our servers, or reverse-engineering the backend functions is prohibited. We may reset or delete progress of anyone who does so.</p>
+<p>The Game is for personal entertainment. Cheating, exploiting bugs, manipulating scores or the leaderboard, attempting unauthorized access to our servers, or reverse-engineering the backend functions is prohibited. We may reset or delete the progress of anyone who does so.</p>
 <h2>2. Account and Pi Network</h2>
 <p>Signing in with Pi Network is optional. You are responsible for your Pi account and its security. Your use of Pi services is governed by Pi's own terms and policies.</p>
 <h2>3. Purchases and payments</h2>
-<ul>
-<li>Paid items (such as the Rainbow skin, a coin pack, an extra life) are bought with Pi inside the Game and delivered digitally.</li>
-<li>Prices are shown before payment; payments are processed by Pi and we do not control network fees or timing.</li>
-<li>Digital items are virtual, have no cash value outside the Game, and cannot be transferred or sold.</li>
-<li>Because items are delivered immediately, completed payments are generally non-refundable, unless local law requires otherwise or delivery failed because of our error — in that case contact us with your payment ID.</li>
-</ul>
-<h2>4. In-game coins and items</h2>
-<p>Coins (🪙), skins and upgrades are virtual items with no monetary value. We may adjust prices, balance, or reset accounts when needed to protect the Game.</p>
+<ul><li>Paid items (such as the Rainbow skin, a coin pack or an extra life) are bought with Pi inside the Game and delivered digitally.</li><li>Prices are shown before payment; payments are processed by Pi and we do not control network fees or timing.</li><li>Digital items are virtual, have no cash value outside the Game, and cannot be transferred or sold.</li><li>Because items are delivered immediately, completed payments are generally non-refundable, unless local law requires otherwise or delivery failed because of our error. In that case contact us with your payment ID.</li></ul>
+<h2>4. In-game coins, ships and items</h2>
+<p>Coins, ships, skins and upgrades are virtual items with no monetary value. They only change appearance or convenience as described in the Game. We may adjust prices or balance, or reset accounts when needed to protect the Game.</p>
 <h2>5. Intellectual property</h2>
-<p>The artwork, characters, code, sounds, name and logo belong to the Game's developer and are protected. You may not copy, redistribute or commercially exploit them without written permission.</p>
+<p>The artwork, characters, ships, code, sounds, name and logo belong to the Game's developer and are protected. You may not copy, redistribute or commercially exploit them without written permission.</p>
 <h2>6. Disclaimer</h2>
 <p>The Game is provided "as is" without warranties of any kind. We do not guarantee uninterrupted or error-free operation or that your progress will be retained. Service may be affected by Pi, hosting or internet outages.</p>
 <h2>7. Limitation of liability</h2>
@@ -77,9 +45,246 @@ ul{padding-inline-start:1.3em}
 <p>We may suspend access or discontinue the Game or parts of it at any time. You may stop playing at any time.</p>
 <h2>9. Changes</h2>
 <p>We may update these Terms; continuing to use the Game after an update means you accept them.</p>
-<h2>10. Privacy and contact</h2>
-<p>Your data is handled under our <a href="privacy.html">Privacy Policy</a>. Contact: <a href="mailto:YOUR-EMAIL@example.com">‏‪novaplayinc@gmail.com</a></p>
+<h2>10. Contact</h2>
+<p>Your data is handled under our <a href="privacy.html">Privacy Policy</a>.</p>
+<p>Contact: <a href="mailto:YOUR-EMAIL@example.com">YOUR-EMAIL@example.com</a></p>
+</section>
+<section class="l" id="ar" lang="ar" dir="rtl">
+<h1>الشروط والأحكام</h1><small>آخر تحديث: 7 ديسمبر 2026</small>
+<p>باستخدامك لعبة Neon Orbit (&quot;اللعبة&quot;) فأنت توافق على هذه الشروط. إن لم توافق فلا تستخدم اللعبة.</p>
+<h2>1. استخدام اللعبة</h2>
+<p>اللعبة للترفيه الشخصي. يُمنع الغش، أو استغلال الثغرات، أو التلاعب بالنتائج ولوحة الصدارة، أو محاولة الوصول غير المصرّح به إلى خوادمنا، أو إعادة هندسة الدوال الخلفية. يحق لنا إعادة ضبط أو حذف تقدّم من يخالف ذلك.</p>
+<h2>2. الحساب وPi Network</h2>
+<p>تسجيل الدخول عبر Pi Network اختياري. أنت مسؤول عن حسابك في Pi وأمانه، واستخدامك لخدمات Pi يخضع لشروط Pi وسياساتها.</p>
+<h2>3. المشتريات والمدفوعات</h2>
+<ul><li>العناصر المدفوعة (مثل الشكل القوس قزحي أو حزمة العملات أو حياة إضافية) تُشترى بعملة Pi داخل اللعبة وتُسلَّم رقمياً.</li><li>الأسعار معروضة قبل الدفع، وتُعالَج الدفعة عبر Pi، ولا نتحكم في رسوم الشبكة أو توقيتها.</li><li>العناصر الرقمية افتراضية ولا قيمة نقدية لها خارج اللعبة ولا يمكن تحويلها أو بيعها.</li><li>لأن العناصر تُسلَّم فوراً فالمدفوعات المكتملة غير قابلة للاسترداد عموماً، إلا إذا أوجب القانون المحلي غير ذلك أو فشل التسليم بسبب خطأ منا. في هذه الحالة راسلنا مع معرّف الدفعة.</li></ul>
+<h2>4. العملات والسفن والعناصر داخل اللعبة</h2>
+<p>العملات والسفن والأشكال والترقيات عناصر افتراضية بلا قيمة مالية، وتغيّر المظهر أو الراحة فقط كما هو موضّح في اللعبة. قد نعدّل الأسعار أو التوازن أو نعيد ضبط الحسابات عند اللزوم لحماية اللعبة.</p>
+<h2>5. الملكية الفكرية</h2>
+<p>الرسومات والشخصيات والسفن والشيفرة والأصوات والاسم والشعار ملك لمطوّر اللعبة ومحمية. لا يجوز نسخها أو إعادة توزيعها أو استغلالها تجارياً دون إذن مكتوب.</p>
+<h2>6. إخلاء المسؤولية</h2>
+<p>تُقدَّم اللعبة "كما هي" دون ضمانات من أي نوع. لا نضمن عملها دون انقطاع أو أخطاء أو الاحتفاظ بتقدّمك، وقد تتأثر الخدمة بانقطاع Pi أو الاستضافة أو الإنترنت.</p>
+<h2>7. حدود المسؤولية</h2>
+<p>إلى أقصى حد يسمح به القانون، لا نتحمل مسؤولية أي أضرار غير مباشرة أو عرضية أو فقدان بيانات أو أرباح ناتج عن استخدام اللعبة.</p>
+<h2>8. التعليق والإنهاء</h2>
+<p>يحق لنا تعليق الوصول أو إيقاف اللعبة أو أجزاء منها في أي وقت، ويمكنك التوقف عن اللعب متى شئت.</p>
+<h2>9. التعديلات</h2>
+<p>قد نحدّث هذه الشروط، واستمرارك في استخدام اللعبة بعد التحديث يعني قبولك لها.</p>
+<h2>10. للتواصل</h2>
+<p>تُعالَج بياناتك وفق <a href="privacy.html">سياسة الخصوصية</a>.</p>
+<p>للتواصل: <a href="mailto:YOUR-EMAIL@example.com">YOUR-EMAIL@example.com</a></p>
+</section>
+<section class="l" id="fr" lang="fr" dir="ltr">
+<h1>Conditions d’utilisation</h1><small>Dernière mise à jour : 7 décembre 2026</small>
+<p>En utilisant Neon Orbit (le « Jeu »), vous acceptez ces Conditions. Si vous les refusez, n’utilisez pas le Jeu.</p>
+<h2>1. Utilisation du Jeu</h2>
+<p>Le Jeu est destiné au divertissement personnel. Sont interdits : la triche, l’exploitation de bugs, la manipulation des scores ou du classement, toute tentative d’accès non autorisé à nos serveurs et la rétro-ingénierie des fonctions serveur. Nous pouvons réinitialiser ou supprimer la progression de tout contrevenant.</p>
+<h2>2. Compte et Pi Network</h2>
+<p>La connexion avec Pi Network est facultative. Vous êtes responsable de votre compte Pi et de sa sécurité. L’utilisation des services Pi est régie par les conditions et politiques de Pi.</p>
+<h2>3. Achats et paiements</h2>
+<ul><li>Les objets payants (comme le skin Arc-en-ciel, un pack de pièces ou une vie supplémentaire) s’achètent en Pi dans le Jeu et sont livrés numériquement.</li><li>Les prix sont affichés avant le paiement ; les paiements sont traités par Pi et nous ne contrôlons ni les frais réseau ni les délais.</li><li>Les objets numériques sont virtuels, n’ont aucune valeur monétaire hors du Jeu et ne peuvent être ni transférés ni revendus.</li><li>Les objets étant livrés immédiatement, les paiements effectués ne sont généralement pas remboursables, sauf si la loi locale l’exige ou si la livraison a échoué par notre faute. Dans ce cas, contactez-nous avec votre identifiant de paiement.</li></ul>
+<h2>4. Pièces, vaisseaux et objets du Jeu</h2>
+<p>Les pièces, vaisseaux, skins et améliorations sont des objets virtuels sans valeur monétaire ; ils ne modifient que l’apparence ou le confort comme indiqué dans le Jeu. Nous pouvons ajuster les prix ou l’équilibrage, ou réinitialiser des comptes si nécessaire pour protéger le Jeu.</p>
+<h2>5. Propriété intellectuelle</h2>
+<p>Les illustrations, personnages, vaisseaux, code, sons, nom et logo appartiennent au développeur du Jeu et sont protégés. Vous ne pouvez pas les copier, redistribuer ou exploiter commercialement sans autorisation écrite.</p>
+<h2>6. Exclusion de garantie</h2>
+<p>Le Jeu est fourni « tel quel », sans garantie d’aucune sorte. Nous ne garantissons ni un fonctionnement ininterrompu ou sans erreur, ni la conservation de votre progression. Le service peut être affecté par des pannes de Pi, de l’hébergement ou d’Internet.</p>
+<h2>7. Limitation de responsabilité</h2>
+<p>Dans les limites permises par la loi, nous ne sommes pas responsables des dommages indirects ou accessoires, ni de la perte de données ou de profits liée à l’utilisation du Jeu.</p>
+<h2>8. Suspension et résiliation</h2>
+<p>Nous pouvons suspendre l’accès ou arrêter le Jeu, en tout ou en partie, à tout moment. Vous pouvez cesser de jouer quand vous le souhaitez.</p>
+<h2>9. Modifications</h2>
+<p>Nous pouvons mettre à jour ces Conditions ; continuer à utiliser le Jeu après une mise à jour vaut acceptation.</p>
+<h2>10. Contact</h2>
+<p>Vos données sont traitées conformément à notre <a href="privacy.html">Politique de confidentialité</a>.</p>
+<p>Contact: <a href="mailto:YOUR-EMAIL@example.com">YOUR-EMAIL@example.com</a></p>
+</section>
+<section class="l" id="es" lang="es" dir="ltr">
+<h1>Términos del servicio</h1><small>Última actualización: 7 de diciembre de 2026</small>
+<p>Al usar Neon Orbit (el «Juego») aceptas estos Términos. Si no estás de acuerdo, no uses el Juego.</p>
+<h2>1. Uso del Juego</h2>
+<p>El Juego es para entretenimiento personal. Está prohibido hacer trampa, aprovechar errores, manipular puntuaciones o la clasificación, intentar acceder sin autorización a nuestros servidores o aplicar ingeniería inversa a las funciones del servidor. Podemos reiniciar o eliminar el progreso de quien lo haga.</p>
+<h2>2. Cuenta y Pi Network</h2>
+<p>Iniciar sesión con Pi Network es opcional. Eres responsable de tu cuenta de Pi y de su seguridad. El uso de los servicios de Pi se rige por los términos y políticas de Pi.</p>
+<h2>3. Compras y pagos</h2>
+<ul><li>Los objetos de pago (como el aspecto Arcoíris, un paquete de monedas o una vida extra) se compran con Pi dentro del Juego y se entregan digitalmente.</li><li>Los precios se muestran antes del pago; Pi procesa los pagos y no controlamos las comisiones de red ni los tiempos.</li><li>Los objetos digitales son virtuales, no tienen valor en efectivo fuera del Juego y no se pueden transferir ni vender.</li><li>Como los objetos se entregan al instante, los pagos completados generalmente no son reembolsables, salvo que la ley local exija lo contrario o la entrega falle por un error nuestro. En ese caso, contáctanos con tu ID de pago.</li></ul>
+<h2>4. Monedas, naves y objetos del Juego</h2>
+<p>Las monedas, naves, aspectos y mejoras son objetos virtuales sin valor monetario; solo cambian la apariencia o la comodidad según se describe en el Juego. Podemos ajustar precios o el equilibrio, o reiniciar cuentas cuando sea necesario para proteger el Juego.</p>
+<h2>5. Propiedad intelectual</h2>
+<p>Las ilustraciones, personajes, naves, código, sonidos, nombre y logotipo pertenecen al desarrollador del Juego y están protegidos. No puedes copiarlos, redistribuirlos ni explotarlos comercialmente sin permiso por escrito.</p>
+<h2>6. Exención de responsabilidad</h2>
+<p>El Juego se ofrece «tal cual», sin garantías de ningún tipo. No garantizamos un funcionamiento ininterrumpido o sin errores ni que se conserve tu progreso. El servicio puede verse afectado por caídas de Pi, del alojamiento o de Internet.</p>
+<h2>7. Limitación de responsabilidad</h2>
+<p>En la máxima medida permitida por la ley, no somos responsables de daños indirectos o incidentales, ni de la pérdida de datos o beneficios derivada del uso del Juego.</p>
+<h2>8. Suspensión y terminación</h2>
+<p>Podemos suspender el acceso o discontinuar el Juego, total o parcialmente, en cualquier momento. Puedes dejar de jugar cuando quieras.</p>
+<h2>9. Cambios</h2>
+<p>Podemos actualizar estos Términos; seguir usando el Juego después de una actualización significa que los aceptas.</p>
+<h2>10. Contacto</h2>
+<p>Tus datos se tratan conforme a nuestra <a href="privacy.html">Política de privacidad</a>.</p>
+<p>Contacto: <a href="mailto:YOUR-EMAIL@example.com">YOUR-EMAIL@example.com</a></p>
+</section>
+<section class="l" id="tr" lang="tr" dir="ltr">
+<h1>Kullanım Şartları</h1><small>Son güncelleme: 7 Aralık 2026</small>
+<p>Neon Orbit’i (&quot;Oyun&quot;) kullanarak bu Şartları kabul etmiş olursunuz. Kabul etmiyorsanız Oyunu kullanmayın.</p>
+<h2>1. Oyunun kullanımı</h2>
+<p>Oyun kişisel eğlence içindir. Hile yapmak, hatalardan yararlanmak, skorları veya skor tablosunu manipüle etmek, sunucularımıza yetkisiz erişmeye çalışmak veya arka uç fonksiyonlarını tersine mühendislikle incelemek yasaktır. Bunu yapanların ilerlemesini sıfırlayabilir veya silebiliriz.</p>
+<h2>2. Hesap ve Pi Network</h2>
+<p>Pi Network ile giriş isteğe bağlıdır. Pi hesabınızdan ve güvenliğinden siz sorumlusunuz. Pi hizmetlerini kullanımınız Pi’nin kendi şart ve politikalarına tabidir.</p>
+<h2>3. Satın alımlar ve ödemeler</h2>
+<ul><li>Ücretli öğeler (Gökkuşağı görünümü, jeton paketi veya ekstra can gibi) Oyun içinde Pi ile satın alınır ve dijital olarak teslim edilir.</li><li>Fiyatlar ödemeden önce gösterilir; ödemeler Pi tarafından işlenir ve ağ ücretlerini veya süresini kontrol etmeyiz.</li><li>Dijital öğeler sanaldır, Oyun dışında nakit değeri yoktur ve devredilemez veya satılamaz.</li><li>Öğeler anında teslim edildiğinden tamamlanan ödemeler genellikle iade edilmez; yerel yasa aksini gerektiriyorsa veya teslimat bizim hatamız nedeniyle başarısız olduysa istisnadır. Bu durumda ödeme kimliğinizle bize ulaşın.</li></ul>
+<h2>4. Oyun içi jetonlar, gemiler ve öğeler</h2>
+<p>Jetonlar, gemiler, görünümler ve geliştirmeler parasal değeri olmayan sanal öğelerdir; yalnızca Oyunda açıklandığı gibi görünümü veya kolaylığı değiştirir. Oyunu korumak için gerektiğinde fiyatları veya dengeyi ayarlayabilir ya da hesapları sıfırlayabiliriz.</p>
+<h2>5. Fikri mülkiyet</h2>
+<p>Grafikler, karakterler, gemiler, kod, sesler, ad ve logo Oyunun geliştiricisine aittir ve korunmaktadır. Yazılı izin olmadan kopyalayamaz, yeniden dağıtamaz veya ticari amaçla kullanamazsınız.</p>
+<h2>6. Sorumluluk reddi</h2>
+<p>Oyun, herhangi bir garanti olmaksızın “olduğu gibi” sunulur. Kesintisiz veya hatasız çalışacağını ya da ilerlemenizin korunacağını garanti etmeyiz. Hizmet; Pi, barındırma veya internet kesintilerinden etkilenebilir.</p>
+<h2>7. Sorumluluğun sınırlandırılması</h2>
+<p>Yasaların izin verdiği azami ölçüde, Oyunun kullanımından kaynaklanan dolaylı veya arızi zararlardan, veri veya kâr kaybından sorumlu değiliz.</p>
+<h2>8. Askıya alma ve sonlandırma</h2>
+<p>Erişimi askıya alabilir veya Oyunu ya da bir bölümünü istediğimiz zaman durdurabiliriz. İstediğiniz zaman oynamayı bırakabilirsiniz.</p>
+<h2>9. Değişiklikler</h2>
+<p>Bu Şartları güncelleyebiliriz; güncellemeden sonra Oyunu kullanmaya devam etmeniz kabul ettiğiniz anlamına gelir.</p>
+<h2>10. İletişim</h2>
+<p>Verileriniz Gizlilik Politikamız kapsamında işlenir.</p>
+<p>İletişim: <a href="mailto:YOUR-EMAIL@example.com">YOUR-EMAIL@example.com</a></p>
+</section>
+<section class="l" id="id" lang="id" dir="ltr">
+<h1>Ketentuan Layanan</h1><small>Terakhir diperbarui: 7 Desember 2026</small>
+<p>Dengan menggunakan Neon Orbit (&quot;Game&quot;), Anda menyetujui Ketentuan ini. Jika tidak setuju, jangan gunakan Game.</p>
+<h2>1. Penggunaan Game</h2>
+<p>Game ini untuk hiburan pribadi. Dilarang curang, mengeksploitasi bug, memanipulasi skor atau papan peringkat, mencoba mengakses server kami tanpa izin, atau melakukan rekayasa balik pada fungsi backend. Kami dapat mereset atau menghapus progres pelanggar.</p>
+<h2>2. Akun dan Pi Network</h2>
+<p>Masuk dengan Pi Network bersifat opsional. Anda bertanggung jawab atas akun Pi dan keamanannya. Penggunaan layanan Pi diatur oleh ketentuan dan kebijakan Pi sendiri.</p>
+<h2>3. Pembelian dan pembayaran</h2>
+<ul><li>Item berbayar (seperti skin Pelangi, paket koin, atau nyawa tambahan) dibeli dengan Pi di dalam Game dan dikirim secara digital.</li><li>Harga ditampilkan sebelum pembayaran; pembayaran diproses oleh Pi dan kami tidak mengendalikan biaya jaringan atau waktunya.</li><li>Item digital bersifat virtual, tidak bernilai uang di luar Game, dan tidak dapat dipindahkan atau dijual.</li><li>Karena item dikirim seketika, pembayaran yang telah selesai umumnya tidak dapat dikembalikan, kecuali hukum setempat mewajibkan lain atau pengiriman gagal karena kesalahan kami. Dalam hal itu hubungi kami dengan ID pembayaran Anda.</li></ul>
+<h2>4. Koin, pesawat, dan item dalam Game</h2>
+<p>Koin, pesawat, skin, dan peningkatan adalah item virtual tanpa nilai uang; hanya mengubah tampilan atau kenyamanan sebagaimana dijelaskan dalam Game. Kami dapat menyesuaikan harga atau keseimbangan, atau mereset akun bila perlu untuk melindungi Game.</p>
+<h2>5. Kekayaan intelektual</h2>
+<p>Karya seni, karakter, pesawat, kode, suara, nama, dan logo adalah milik pengembang Game dan dilindungi. Anda tidak boleh menyalin, mendistribusikan ulang, atau memanfaatkannya secara komersial tanpa izin tertulis.</p>
+<h2>6. Penafian</h2>
+<p>Game disediakan “apa adanya” tanpa jaminan apa pun. Kami tidak menjamin operasi tanpa gangguan atau tanpa kesalahan, atau bahwa progres Anda akan tersimpan. Layanan dapat terpengaruh oleh gangguan Pi, hosting, atau internet.</p>
+<h2>7. Batasan tanggung jawab</h2>
+<p>Sejauh diizinkan hukum, kami tidak bertanggung jawab atas kerugian tidak langsung atau insidental, atau hilangnya data atau keuntungan akibat penggunaan Game.</p>
+<h2>8. Penangguhan dan penghentian</h2>
+<p>Kami dapat menangguhkan akses atau menghentikan Game atau sebagiannya kapan saja. Anda dapat berhenti bermain kapan saja.</p>
+<h2>9. Perubahan</h2>
+<p>Kami dapat memperbarui Ketentuan ini; melanjutkan penggunaan Game setelah pembaruan berarti Anda menerimanya.</p>
+<h2>10. Kontak</h2>
+<p>Data Anda ditangani sesuai <a href="privacy.html">Kebijakan Privasi</a> kami.</p>
+<p>Kontak: <a href="mailto:YOUR-EMAIL@example.com">YOUR-EMAIL@example.com</a></p>
+</section>
+<section class="l" id="ru" lang="ru" dir="ltr">
+<h1>Условия использования</h1><small>Последнее обновление: 7 декабря 2026 г.</small>
+<p>Используя Neon Orbit («Игра»), вы принимаете эти Условия. Если вы не согласны, не используйте Игру.</p>
+<h2>1. Использование Игры</h2>
+<p>Игра предназначена для личного развлечения. Запрещены читерство, использование ошибок, манипуляции с результатами или таблицей лидеров, попытки несанкционированного доступа к нашим серверам и обратная разработка серверных функций. Мы можем сбросить или удалить прогресс нарушителей.</p>
+<h2>2. Аккаунт и Pi Network</h2>
+<p>Вход через Pi Network необязателен. Вы отвечаете за свой аккаунт Pi и его безопасность. Использование сервисов Pi регулируется условиями и политиками Pi.</p>
+<h2>3. Покупки и платежи</h2>
+<ul><li>Платные предметы (например, скин «Радуга», набор монет или дополнительная жизнь) покупаются за Pi в Игре и выдаются в цифровом виде.</li><li>Цены показываются до оплаты; платежи обрабатывает Pi, и мы не контролируем комиссии сети и сроки.</li><li>Цифровые предметы виртуальны, не имеют денежной стоимости вне Игры и не подлежат передаче или продаже.</li><li>Поскольку предметы выдаются сразу, завершённые платежи, как правило, не возвращаются, если иное не требуется местным законом или выдача не удалась по нашей вине. В таком случае свяжитесь с нами, указав идентификатор платежа.</li></ul>
+<h2>4. Монеты, корабли и предметы в Игре</h2>
+<p>Монеты, корабли, скины и улучшения — виртуальные предметы без денежной стоимости; они меняют лишь внешний вид или удобство, как описано в Игре. Мы можем менять цены и баланс или сбрасывать аккаунты, когда это необходимо для защиты Игры.</p>
+<h2>5. Интеллектуальная собственность</h2>
+<p>Графика, персонажи, корабли, код, звуки, название и логотип принадлежат разработчику Игры и защищены. Их нельзя копировать, распространять или использовать в коммерческих целях без письменного разрешения.</p>
+<h2>6. Отказ от гарантий</h2>
+<p>Игра предоставляется «как есть», без каких-либо гарантий. Мы не гарантируем бесперебойную и безошибочную работу или сохранение вашего прогресса. На работу сервиса могут влиять сбои Pi, хостинга или интернета.</p>
+<h2>7. Ограничение ответственности</h2>
+<p>В максимально допустимой законом степени мы не несём ответственности за косвенный или побочный ущерб, потерю данных или прибыли, возникшие из-за использования Игры.</p>
+<h2>8. Приостановка и прекращение</h2>
+<p>Мы можем в любое время приостановить доступ или прекратить работу Игры либо её частей. Вы можете прекратить играть в любой момент.</p>
+<h2>9. Изменения</h2>
+<p>Мы можем обновлять эти Условия; продолжая использовать Игру после обновления, вы их принимаете.</p>
+<h2>10. Контакты</h2>
+<p>Ваши данные обрабатываются в соответствии с нашей Политикой конфиденциальности.</p>
+<p>Контакты: <a href="mailto:YOUR-EMAIL@example.com">YOUR-EMAIL@example.com</a></p>
+</section>
+<section class="l" id="pt" lang="pt" dir="ltr">
+<h1>Termos de Serviço</h1><small>Última atualização: 7 de dezembro de 2026</small>
+<p>Ao usar o Neon Orbit (o «Jogo»), você aceita estes Termos. Se não concordar, não use o Jogo.</p>
+<h2>1. Uso do Jogo</h2>
+<p>O Jogo é para entretenimento pessoal. É proibido trapacear, explorar falhas, manipular pontuações ou o ranking, tentar acessar nossos servidores sem autorização ou fazer engenharia reversa das funções de servidor. Podemos redefinir ou excluir o progresso de quem o fizer.</p>
+<h2>2. Conta e Pi Network</h2>
+<p>Entrar com a Pi Network é opcional. Você é responsável pela sua conta Pi e por sua segurança. O uso dos serviços Pi é regido pelos termos e políticas da Pi.</p>
+<h2>3. Compras e pagamentos</h2>
+<ul><li>Itens pagos (como a skin Arco-íris, um pacote de moedas ou uma vida extra) são comprados com Pi dentro do Jogo e entregues digitalmente.</li><li>Os preços são exibidos antes do pagamento; os pagamentos são processados pela Pi e não controlamos as taxas de rede nem os prazos.</li><li>Itens digitais são virtuais, não têm valor em dinheiro fora do Jogo e não podem ser transferidos ou vendidos.</li><li>Como os itens são entregues imediatamente, pagamentos concluídos geralmente não são reembolsáveis, a menos que a lei local exija o contrário ou a entrega falhe por erro nosso. Nesse caso, entre em contato com seu ID de pagamento.</li></ul>
+<h2>4. Moedas, naves e itens do Jogo</h2>
+<p>Moedas, naves, skins e melhorias são itens virtuais sem valor monetário; alteram apenas a aparência ou a conveniência conforme descrito no Jogo. Podemos ajustar preços ou o equilíbrio, ou redefinir contas quando necessário para proteger o Jogo.</p>
+<h2>5. Propriedade intelectual</h2>
+<p>Arte, personagens, naves, código, sons, nome e logotipo pertencem ao desenvolvedor do Jogo e são protegidos. Você não pode copiá-los, redistribuí-los ou explorá-los comercialmente sem autorização por escrito.</p>
+<h2>6. Isenção de responsabilidade</h2>
+<p>O Jogo é fornecido «como está», sem garantias de qualquer tipo. Não garantimos funcionamento ininterrupto ou sem erros, nem que seu progresso será mantido. O serviço pode ser afetado por interrupções da Pi, da hospedagem ou da internet.</p>
+<h2>7. Limitação de responsabilidade</h2>
+<p>Na máxima extensão permitida por lei, não somos responsáveis por danos indiretos ou incidentais, nem por perda de dados ou lucros decorrentes do uso do Jogo.</p>
+<h2>8. Suspensão e encerramento</h2>
+<p>Podemos suspender o acesso ou descontinuar o Jogo, no todo ou em parte, a qualquer momento. Você pode parar de jogar quando quiser.</p>
+<h2>9. Alterações</h2>
+<p>Podemos atualizar estes Termos; continuar usando o Jogo após uma atualização significa que você os aceita.</p>
+<h2>10. Contato</h2>
+<p>Seus dados são tratados de acordo com nossa <a href="privacy.html">Política de Privacidade</a>.</p>
+<p>Contato: <a href="mailto:YOUR-EMAIL@example.com">YOUR-EMAIL@example.com</a></p>
+</section>
+<section class="l" id="vi" lang="vi" dir="ltr">
+<h1>Điều khoản dịch vụ</h1><small>Cập nhật lần cuối: 7 tháng 12, 2026</small>
+<p>Khi sử dụng Neon Orbit (&quot;Trò chơi&quot;), bạn đồng ý với các Điều khoản này. Nếu không đồng ý, vui lòng không sử dụng Trò chơi.</p>
+<h2>1. Sử dụng Trò chơi</h2>
+<p>Trò chơi dùng cho giải trí cá nhân. Nghiêm cấm gian lận, khai thác lỗi, thao túng điểm số hoặc bảng xếp hạng, cố truy cập trái phép vào máy chủ hoặc dịch ngược các hàm phía máy chủ. Chúng tôi có thể đặt lại hoặc xóa tiến trình của người vi phạm.</p>
+<h2>2. Tài khoản và Pi Network</h2>
+<p>Đăng nhập bằng Pi Network là tùy chọn. Bạn chịu trách nhiệm về tài khoản Pi và bảo mật của nó. Việc dùng dịch vụ Pi tuân theo điều khoản và chính sách của Pi.</p>
+<h2>3. Mua hàng và thanh toán</h2>
+<ul><li>Vật phẩm trả phí (như giao diện Cầu vồng, gói xu hoặc mạng thêm) được mua bằng Pi trong Trò chơi và giao dưới dạng kỹ thuật số.</li><li>Giá được hiển thị trước khi thanh toán; thanh toán do Pi xử lý và chúng tôi không kiểm soát phí mạng hay thời gian.</li><li>Vật phẩm kỹ thuật số là ảo, không có giá trị tiền mặt ngoài Trò chơi và không thể chuyển nhượng hay bán lại.</li><li>Vì vật phẩm được giao ngay lập tức, các khoản thanh toán đã hoàn tất thường không được hoàn lại, trừ khi luật địa phương yêu cầu khác hoặc việc giao hàng thất bại do lỗi của chúng tôi. Khi đó hãy liên hệ kèm mã thanh toán.</li></ul>
+<h2>4. Xu, phi cơ và vật phẩm trong Trò chơi</h2>
+<p>Xu, phi cơ, giao diện và nâng cấp là vật phẩm ảo không có giá trị tiền tệ; chỉ thay đổi diện mạo hoặc sự tiện lợi như mô tả trong Trò chơi. Chúng tôi có thể điều chỉnh giá hoặc cân bằng, hoặc đặt lại tài khoản khi cần để bảo vệ Trò chơi.</p>
+<h2>5. Sở hữu trí tuệ</h2>
+<p>Hình ảnh, nhân vật, phi cơ, mã nguồn, âm thanh, tên và logo thuộc về nhà phát triển Trò chơi và được bảo hộ. Bạn không được sao chép, phân phối lại hoặc khai thác thương mại nếu không có sự cho phép bằng văn bản.</p>
+<h2>6. Từ chối bảo đảm</h2>
+<p>Trò chơi được cung cấp “nguyên trạng”, không có bảo đảm nào. Chúng tôi không đảm bảo hoạt động liên tục, không lỗi hay tiến trình của bạn sẽ được giữ lại. Dịch vụ có thể bị ảnh hưởng bởi sự cố của Pi, máy chủ lưu trữ hoặc internet.</p>
+<h2>7. Giới hạn trách nhiệm</h2>
+<p>Trong phạm vi tối đa pháp luật cho phép, chúng tôi không chịu trách nhiệm về thiệt hại gián tiếp hoặc ngẫu nhiên, hay mất dữ liệu hoặc lợi nhuận phát sinh từ việc sử dụng Trò chơi.</p>
+<h2>8. Tạm ngừng và chấm dứt</h2>
+<p>Chúng tôi có thể tạm ngừng quyền truy cập hoặc ngừng Trò chơi hay một phần của nó bất cứ lúc nào. Bạn có thể ngừng chơi bất cứ lúc nào.</p>
+<h2>9. Thay đổi</h2>
+<p>Chúng tôi có thể cập nhật các Điều khoản này; tiếp tục sử dụng Trò chơi sau khi cập nhật nghĩa là bạn chấp nhận.</p>
+<h2>10. Liên hệ</h2>
+<p>Dữ liệu của bạn được xử lý theo <a href="privacy.html">Chính sách quyền riêng tư</a> của chúng tôi.</p>
+<p>Liên hệ: <a href="mailto:YOUR-EMAIL@example.com">YOUR-EMAIL@example.com</a></p>
+</section>
+<section class="l" id="hi" lang="hi" dir="ltr">
+<h1>सेवा की शर्तें</h1><small>अंतिम अपडेट: 7 दिसंबर 2026</small>
+<p>Neon Orbit (&quot;गेम&quot;) का उपयोग करके आप इन शर्तों से सहमत होते हैं। यदि सहमत नहीं हैं, तो गेम का उपयोग न करें।</p>
+<h2>1. गेम का उपयोग</h2>
+<p>गेम व्यक्तिगत मनोरंजन के लिए है। चीटिंग, बग का फ़ायदा उठाना, स्कोर या लीडरबोर्ड में हेरफेर, हमारे सर्वरों तक अनधिकृत पहुँच की कोशिश, या बैकएंड फ़ंक्शन की रिवर्स-इंजीनियरिंग प्रतिबंधित है। ऐसा करने वालों की प्रगति हम रीसेट या हटा सकते हैं।</p>
+<h2>2. खाता और Pi Network</h2>
+<p>Pi Network से साइन-इन वैकल्पिक है। अपने Pi खाते और उसकी सुरक्षा के लिए आप स्वयं ज़िम्मेदार हैं। Pi सेवाओं का आपका उपयोग Pi की अपनी शर्तों और नीतियों से संचालित होता है।</p>
+<h2>3. खरीदारी और भुगतान</h2>
+<ul><li>सशुल्क वस्तुएँ (जैसे इंद्रधनुष स्किन, सिक्कों का पैक या अतिरिक्त जीवन) गेम के भीतर Pi से खरीदी जाती हैं और डिजिटल रूप में दी जाती हैं।</li><li>कीमतें भुगतान से पहले दिखाई जाती हैं; भुगतान Pi द्वारा संसाधित होते हैं और हम नेटवर्क शुल्क या समय को नियंत्रित नहीं करते।</li><li>डिजिटल वस्तुएँ आभासी हैं, गेम के बाहर उनका कोई नकद मूल्य नहीं है, और उन्हें हस्तांतरित या बेचा नहीं जा सकता।</li><li>चूँकि वस्तुएँ तुरंत दी जाती हैं, पूर्ण हुए भुगतान आम तौर पर वापसी योग्य नहीं होते, जब तक स्थानीय कानून अन्यथा न कहे या हमारी गलती से डिलीवरी विफल न हुई हो। ऐसी स्थिति में अपनी भुगतान आईडी के साथ हमसे संपर्क करें।</li></ul>
+<h2>4. गेम के सिक्के, जहाज़ और वस्तुएँ</h2>
+<p>सिक्के, जहाज़, स्किन और अपग्रेड आभासी वस्तुएँ हैं जिनका कोई मौद्रिक मूल्य नहीं है; वे गेम में बताए अनुसार केवल रूप या सुविधा बदलती हैं। गेम की सुरक्षा के लिए आवश्यक होने पर हम कीमतें या संतुलन बदल सकते हैं या खाते रीसेट कर सकते हैं।</p>
+<h2>5. बौद्धिक संपदा</h2>
+<p>कलाकृति, पात्र, जहाज़, कोड, ध्वनियाँ, नाम और लोगो गेम के डेवलपर के हैं और सुरक्षित हैं। लिखित अनुमति के बिना आप इन्हें कॉपी, पुनर्वितरित या व्यावसायिक रूप से उपयोग नहीं कर सकते।</p>
+<h2>6. अस्वीकरण</h2>
+<p>गेम “जैसा है” के आधार पर बिना किसी प्रकार की वारंटी के प्रदान किया जाता है। हम निर्बाध या त्रुटि-रहित संचालन, या आपकी प्रगति के सुरक्षित रहने की गारंटी नहीं देते। सेवा Pi, होस्टिंग या इंटरनेट में रुकावट से प्रभावित हो सकती है।</p>
+<h2>7. दायित्व की सीमा</h2>
+<p>कानून द्वारा अनुमत अधिकतम सीमा तक, गेम के उपयोग से उत्पन्न अप्रत्यक्ष या आकस्मिक क्षति, या डेटा अथवा लाभ की हानि के लिए हम उत्तरदायी नहीं हैं।</p>
+<h2>8. निलंबन और समाप्ति</h2>
+<p>हम किसी भी समय पहुँच निलंबित कर सकते हैं या गेम अथवा उसके हिस्सों को बंद कर सकते हैं। आप कभी भी खेलना बंद कर सकते हैं।</p>
+<h2>9. बदलाव</h2>
+<p>हम इन शर्तों को अपडेट कर सकते हैं; अपडेट के बाद गेम का उपयोग जारी रखने का अर्थ है कि आप इन्हें स्वीकार करते हैं।</p>
+<h2>10. संपर्क</h2>
+<p>आपका डेटा हमारी <a href="privacy.html">गोपनीयता नीति</a> के अनुसार संभाला जाता है।</p>
+<p>संपर्क: <a href="mailto:YOUR-EMAIL@example.com">YOUR-EMAIL@example.com</a></p>
 </section>
 </main>
+<script>
+(function(){
+var d=document,root=d.documentElement,secs=[].slice.call(d.querySelectorAll('section.l')),btns=[].slice.call(d.querySelectorAll('#langs button'));
+root.className='js';
+function show(l){secs.forEach(function(s){s.classList.toggle('on',s.id===l)});btns.forEach(function(b){b.classList.toggle('on',b.dataset.l===l)});}
+btns.forEach(function(b){b.onclick=function(){show(b.dataset.l);try{history.replaceState(null,'','#'+b.dataset.l)}catch(e){}}});
+var h=(location.hash||'').slice(1),saved=null;try{saved=localStorage.getItem('no_lang')}catch(e){}
+var ids=secs.map(function(s){return s.id});
+show(ids.indexOf(h)>-1?h:(ids.indexOf(saved)>-1?saved:'en'));
+})();
+</script>
 </body>
 </html>
