@@ -1,24 +1,38 @@
 // عدّل هذا الرابط إلى رابط موقعك على Netlify (نفس موقع Super Cowboy)
 const API='https://neon-orbit333.netlify.app/.netlify/functions';
 let piUser=null,piToken=null;
-const BUILD='b18-login';
+const BUILD='b19-diag';
 (()=>{const e=document.getElementById('build');if(e)e.textContent='build '+BUILD+' · Pi SDK '+(window.Pi?'✓':'✗')+' · PiBrowser '+(/PiBrowser/i.test(navigator.userAgent)?'✓':'✗')})();
 const post=(fn,b)=>fetch(API+'/'+fn,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)}).then(r=>r.json());
-let piErr='';
+let piErr='',piBusy=null;
 const piWait=(p,ms)=>Promise.race([p,new Promise((_,rj)=>setTimeout(()=>rj(new Error('timeout')),ms))]);
-async function piLogin(needWallet){
-  piErr='';
+const msg=e=>(e&&e.message)||String(e);
+function piLogin(needWallet){
+  if(piBusy)return piBusy;               // نمنع استدعاءين متزامنين لـ authenticate
+  piBusy=piLogin0(needWallet).finally(()=>{piBusy=null});return piBusy
+}
+async function piLogin0(needWallet){
+  piErr='';const log=[];
   if(!window.Pi){piErr='no_pi_sdk';return null}
-  try{Pi.init({version:'2.0'})}catch(e){piErr='init: '+((e&&e.message)||e)}
+  log.push(location.origin.replace('https://',''));
+  log.push((navigator.userAgent.match(/PiBrowser\/[\d.]+/)||['noPiUA'])[0]);
+  try{Pi.init({version:'2.0'});log.push('init ok')}catch(e){log.push('init:'+msg(e))}
+  // 1) هل جسر Pi Browser يرد أصلاً؟ إن لم يرد فالتطبيق غير معروف لـ Pi Browser (رابط/تسجيل البوابة)
+  try{const f=await piWait(Pi.nativeFeaturesList(),6000);log.push('bridge ok('+((f&&f.length)||0)+')')}catch(e){log.push('bridge:'+msg(e))}
   const cb=p=>{if(!p||!p.identifier)return;
     if(p.transaction&&p.transaction.txid)post('pi-payment',{action:'complete',paymentId:p.identifier,txid:p.transaction.txid}).catch(()=>{});
     else post('pi-payment',{action:'cancel',paymentId:p.identifier}).catch(()=>{})};
-  // الدخول العادي: username + payments فقط (متوافق مع الميننت). صلاحية المحفظة تُطلب عند المطالبة بمكافأة Test-Pi فقط
-  const sc=needWallet?['username','payments','wallet_address']:['username','payments'];
-  try{
-    const a=await piWait(Pi.authenticate(sc,cb),20000);
-    piUser=a.user.username;piToken=a.accessToken;await cloudLoad();return piUser
-  }catch(e){piErr=(e&&e.message)||String(e);return null}
+  // 2) المحاولة الكاملة ثم المحاولة بصلاحية username فقط لمعرفة هل الصلاحية هي المشكلة
+  const tries=[needWallet?['username','payments','wallet_address']:['username','payments'],['username']];
+  for(const sc of tries){
+    try{
+      const a=await piWait(Pi.authenticate(sc,cb),15000);
+      piUser=a.user.username;piToken=a.accessToken;await cloudLoad();
+      if(sc.length===1)log.push('login ok بدون payments');
+      piErr=log.join(' | ');return piUser
+    }catch(e){log.push(sc.join('+')+':'+msg(e))}
+  }
+  piErr=log.join(' | ');return null
 }
 function piBuy(item,amount,memo,done){
   if(!window.Pi){alert(T('needpi')+' [no_pi_sdk]');return}
@@ -44,3 +58,4 @@ async function piClaim(retry){
   }
   return j;
 }
+  
