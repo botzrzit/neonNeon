@@ -5,7 +5,7 @@ addEventListener('resize',rs);rs();
 const RING=[.22,.335,.45],TAU=Math.PI*2;
 const S={get(k,d){try{const v=localStorage.getItem('no_'+k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem('no_'+k,JSON.stringify(v))}catch(e){}}};
 const D={best:S.get('best',0),coins:S.get('coins',0),skin:S.get('skin','aqua'),own:S.get('own',['aqua']),board:S.get('board',[]),up:S.get('up',{})};
-const SKINS=[{id:'aqua',c:'#2ef2d0',p:0},{id:'gold',c:'#ffc94a',p:40},{id:'pink',c:'#ff3d81',p:80},{id:'white',c:'#ffffff',p:150},{id:'rainbow',c:'#9b6bff',pi:1},{id:'ship1',c:'#4ab8ff',p:250},{id:'ship2',c:'#ff4a4a',p:400},{id:'ship3',c:'#ffc400',p:600}];
+const SKINS=[{id:'aqua',c:'#2ef2d0',p:0},{id:'gold',c:'#ffc94a',p:40},{id:'pink',c:'#ff3d81',p:80},{id:'white',c:'#ffffff',p:150},{id:'rainbow',c:'#9b6bff',pi:1}];
 const skinCol=()=>D.skin==='rainbow'?`hsl(${(performance.now()/8)%360},100%,60%)`:SKINS.find(s=>s.id===D.skin).c;
 const stars=Array.from({length:70},()=>({x:Math.random(),y:Math.random(),s:Math.random()*1.6+.4,p:Math.random()*6}));
 var WRL={bg0:'#1d0f4a',bg1:'#07041a'};let B=[],EX=[],dieT=0,rapidT=0,fireT=0,tr=.335,bossT=0,bossHP=0,bossMax=1,bossWins=0,stage=0,bossHit=0,bossAtk=0,bossDie=0,BX=0,BY=0,BP=[],bossLive=0,bossPaid=0,bossShot=1;var cfg=null,LV=0,kills=0,gemsGot=0,dirP=1,PSP=1.5,shipTint={};let st='menu',P={a:0,rr:RING[1],trail:[]},E=[],F=[],score=0,t,lives=3,combo=0,comboT,inv=0,shake=0,spawnT,ringIdx,dirR,shield,slowT=0,run;
@@ -61,13 +61,7 @@ const SH=new Image();let shOk=false;SH.onload=()=>shOk=true;SH.src='images/ship.
 const SPR={"ship":[[0,0,120,72,81.0,37.5],[120,0,120,72,80.5,37.5],[240,0,120,72,80.5,37.5],[360,0,120,72,81.0,37.5],[480,0,120,72,81.0,37.5],[600,0,120,72,80.5,37.5],[720,0,120,72,81.0,37.5]],"slow":[[0,72,120,72,81.0,34.0],[120,72,120,72,80.5,34.0],[240,72,120,72,80.5,34.0],[360,72,120,72,80.5,34.0],[480,72,120,72,80.5,34.0]],"boom":[[0,144,120,72,60,36],[120,144,120,72,60,36],[240,144,120,72,60,36],[360,144,120,72,60,36],[480,144,120,72,60,36]]};
 function spr(k,i,x,y,rot,sc,src){const f=SPR[k][i%SPR[k].length];g.save();g.translate(x,y);g.rotate(rot);g.scale(sc,sc);g.drawImage(src||SH,f[0],f[1],f[2],f[3],-f[4],-f[5],f[2],f[3]);g.restore()}
 const SKH={aqua:175,gold:45,pink:330};
-// سفن المقاتلات المدفوعة: ship1 أزرق · ship2 أحمر · ship3 أصفر (ورقة إطارات: عادي 8 / تباطؤ 5 / انفجار 3)
-const NSH=new Image();let nshOk=false;NSH.onload=()=>nshOk=true;NSH.src='images/ships/ships.png';
-const NSK=['ship1','ship2','ship3'];
-NSK.forEach((id,n)=>{const f=(r,c)=>[c*140,(n*3+r)*110,140,110,70,55];
- SPR['ship_'+id]=Array.from({length:8},(_,c)=>f(0,c));SPR['slow_'+id]=Array.from({length:5},(_,c)=>f(1,c));SPR['boom_'+id]=[0,1,1,2,2].map(c=>f(2,c))});
-const nsOn=()=>nshOk&&NSK.includes(D.skin),skK=k=>nsOn()?k+'_'+D.skin:k;
-function shipSrc(){if(nsOn())return NSH;if(!shOk||D.skin==='white')return SH;let key=D.skin,h=SKH[D.skin];if(D.skin==='rainbow'){const q=Math.floor(performance.now()/100)%12;key='rb'+q;h=q*30}
+function shipSrc(){if(!shOk||D.skin==='white')return SH;let key=D.skin,h=SKH[D.skin];if(D.skin==='rainbow'){const q=Math.floor(performance.now()/100)%12;key='rb'+q;h=q*30}
 if(shipTint[key])return shipTint[key];
 try{const c=document.createElement('canvas');c.width=SH.width;c.height=SH.height;const x=c.getContext('2d');x.drawImage(SH,0,0);const im=x.getImageData(0,0,c.width,c.height),d=im.data,hh=h/360;
 const f=(p,q,t)=>{t<0&&(t+=1);t>1&&(t-=1);return t<1/6?p+(q-p)*6*t:t<.5?q:t<2/3?p+(q-p)*(2/3-t)*6:p};
@@ -119,10 +113,10 @@ g.globalAlpha=1;const col=skinCol();g.lineCap='round';
 for(const b of B){g.strokeStyle=col;g.lineWidth=4;g.globalAlpha=Math.min(1,b.l*3);g.beginPath();g.arc(cx,cy,b.r*U,Math.min(b.a,b.a-.07*b.dr),Math.max(b.a,b.a-.07*b.dr));g.stroke()}
 const tl=P.trail;g.strokeStyle=col;for(let i=1;i<tl.length;i++){g.globalAlpha=i/tl.length*.6;g.lineWidth=i/tl.length*9;g.beginPath();g.moveTo(...tl[i-1]);g.lineTo(...tl[i]);g.stroke()}g.globalAlpha=1;
 const[px,py]=pos(P.a,P.rr),SC=.12*U/60;if(st!=='dying'&&!(inv>0&&Math.floor(s*14)%2)){
-if(shOk)spr(skK(slowT>0?'slow':'ship'),Math.floor(s*14),px,py,P.a+(dirP>0?1:-1)*Math.PI/2,SC,shipSrc());
+if(shOk)spr(slowT>0?'slow':'ship',Math.floor(s*14),px,py,P.a+(dirP>0?1:-1)*Math.PI/2,SC,shipSrc());
 else{g.save();g.shadowColor=col;g.shadowBlur=24;g.fillStyle='#fff';g.beginPath();g.arc(px,py,.024*U,0,TAU);g.fill();g.fillStyle=col;g.beginPath();g.arc(px,py,.016*U,0,TAU);g.fill();g.restore()}
 if(shield){const q=g.createRadialGradient(px,py,.02*U,px,py,.06*U);q.addColorStop(0,'rgba(91,184,255,0)');q.addColorStop(1,'rgba(91,184,255,.35)');g.fillStyle=q;g.strokeStyle='rgba(140,210,255,.9)';g.lineWidth=2;g.beginPath();g.arc(px,py,.06*U,0,TAU);g.fill();g.stroke()}}
-for(const x of EX){if(x.k==='drone'){if(DRok){const i=1+Math.floor(x.t*12);if(i<7)spr2(DR_IMG,DR.boom,i,x.x,x.y,0,.2*U/DR.bw)}}else if(x.k==='fighter'){if(FTok){const i=Math.floor(x.t*6);if(i<5)spr2(FT_IMG,FT.boom,i,x.x,x.y,x.a+(x.w>0?Math.PI/2:-Math.PI/2),.28*U/FT.bw)}}else if(shOk){const i=Math.floor(x.t*14);if(i<5)spr(skK('boom'),i,x.x,x.y,0,SC*1.5*x.s,nsOn()?NSH:undefined)}}
+for(const x of EX){if(x.k==='drone'){if(DRok){const i=1+Math.floor(x.t*12);if(i<7)spr2(DR_IMG,DR.boom,i,x.x,x.y,0,.2*U/DR.bw)}}else if(x.k==='fighter'){if(FTok){const i=Math.floor(x.t*6);if(i<5)spr2(FT_IMG,FT.boom,i,x.x,x.y,x.a+(x.w>0?Math.PI/2:-Math.PI/2),.28*U/FT.bw)}}else if(shOk){const i=Math.floor(x.t*14);if(i<5)spr('boom',i,x.x,x.y,0,SC*1.5*x.s)}}
 g.globalCompositeOperation='lighter';for(const f of F){g.globalAlpha=Math.max(f.m,0);g.fillStyle=f.c;g.beginPath();g.arc(f.x,f.y,2.5,0,TAU);g.fill()}g.globalCompositeOperation='source-over';g.globalAlpha=1}
 let last=performance.now();
 let lastS=0;
@@ -142,7 +136,14 @@ $('pbtn').onclick=()=>setPause(1);$('presume').onclick=()=>setPause(0);
 $('pquit').onclick=()=>{A.hold=0;st='menu';show('menu')};
 addEventListener('keydown',e=>{if(e.code==='Escape'||e.code==='KeyP')setPause(st==='play')});
 document.addEventListener('visibilitychange',()=>{if(document.hidden)setPause(1)});
+$('bClaim').onclick=async()=>{const b=$('bClaim');if(b.disabled)return;if(!window.Pi||!piToken){alert(T('needpi'));return}
+  b.disabled=true;b.textContent=T('a2uBusy');
+  try{const r=await piClaim();const e=r&&r.error;
+    alert(r&&r.ok?T('a2uOk'):e==='already_claimed'?T('a2uDone'):e==='limit_reached'?T('a2uLimit'):e==='busy'?T('a2uBusy'):(e==='invalid_token'||e==='missing_token')?T('needpi'):T('a2uErr')+' ['+(e||'?')+(r&&r.msg?': '+r.msg:'')+(r&&r.detail?' '+JSON.stringify(r.detail).slice(0,120):'')+']')}
+  catch(x){alert(T('a2uErr')+' [net: '+(x&&x.message||x)+']')}
+  b.disabled=false;b.textContent=T('a2uBtn')};
 $('bLang').onclick=()=>show('langs');
 $('bSnd').onclick=()=>{A.init();$('bSnd').textContent=A.toggle()?'🔊':'🔇'};
-$('bLogin').onclick=async()=>{const u=await piLogin();$('user').textContent=u?T('hello')+' '+u:T('needpi')};
+$('bLogin').onclick=async()=>{const b=$('bLogin');if(b.disabled)return;b.disabled=true;const u=await piLogin();b.disabled=false;
+  if(u)$('user').textContent=T('hello')+' '+u;else{$('user').textContent=T('needpi');alert(T('needpi')+' ['+(piErr||'?')+'] '+BUILD)}};
 applyLang();reset();show('menu');requestAnimationFrame(loop);
