@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+<html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -19,11 +19,12 @@
   <h1 data-i="title"></h1>
   <p data-i="desc"></p>
   <p id="user"></p>
+  <p id="build" style="font-size:11px;opacity:.55;margin:4px 0 0;direction:ltr"></p>
   <button id="play" data-i="play"></button>
   <button class="s" id="bDaily"></button>
+  <button class="s" id="bClaim" data-i="a2uBtn"></button>
   <div class="row"><button class="s" id="bMis" data-i="missions"></button><button class="s" id="bShop" data-i="shop"></button><button class="s" id="bBoard" data-i="board"></button></div>
   <div class="row"><button class="s" id="bLogin" data-i="login"></button><button class="s" id="bLang"></button><button class="s" id="bSnd">🔊</button></div>
-  <p class="legal"><a href="privacy.html">سياسة الخصوصية · Privacy</a> &nbsp;|&nbsp; <a href="terms.html">الشروط · Terms</a></p>
 </div>
 <div id="levels" class="scr hide"><h2 data-i="levels"></h2><div id="wtabs" class="row"></div><div id="lgrid"></div><button class="s" data-back data-i="back"></button></div>
 <div id="langs" class="scr hide"><h2 data-i="langs"></h2><div id="lang"></div><button class="s" data-back data-i="back"></button></div>
@@ -33,12 +34,12 @@
 <div id="board" class="scr hide"><h2 data-i="board"></h2><ol id="rows"></ol><button class="s" data-back data-i="back"></button></div>
 <div id="pause" class="scr hide"><h2 data-i="paused"></h2><button id="presume" data-i="resume"></button><button class="s" id="pquit" data-i="quit"></button></div>
 <div id="over" class="scr hide"><h1 data-i="over"></h1><p id="res"></p><p id="bst"></p><button id="again" data-i="again"></button><button class="s" data-back data-i="menu"></button></div>
-<script src="js/i18n.js"></script>
-<script src="js/audio.js"></script>
-<script src="js/pi.js"></script>
-<script src="js/game.js"></script>
-<script src="js/extras.js"></script>
-<script src="js/worlds.js"></script>
-<script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{})</script>
+<script src="js/i18n.js?v=18"></script>
+<script src="js/audio.js?v=18"></script>
+<script src="js/pi.js?v=18"></script>
+<script src="js/game.js?v=18"></script>
+<script src="js/extras.js?v=18"></script>
+<script src="js/worlds.js?v=18"></script>
+<script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js?v=18').catch(()=>{})</script>
 </body>
 </html>
