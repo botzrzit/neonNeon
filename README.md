@@ -41,6 +41,6 @@ Survive the orbits, collect every crystal, defeat the bosses, and prove that you
 
 One Tap. Endless Orbit. Infinite Challenges.
 
----
+--
 
 Neon Orbit – A cosmic arcade adventure by Super Cowboy.
